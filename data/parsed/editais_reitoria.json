@@ -2057,8 +2057,8 @@
   "categorias": [
    "Ensino"
   ],
-  "atualizacao": "23/09/2026 15:46",
-  "hash": "3dd901cba7749522f84c7fc35989ef1dcc4c34a7bcd1c589d3353ece88f927f4",
+  "atualizacao": "27/11/2026 15:57",
+  "hash": "bd7a99cf9b11e91e8d1820b7254a9023da6c473c20d54fa7dd652fa513524fbe",
   "veredito": {
    "categoria": "rede",
    "publico": "estudantes_e_servidores",
@@ -2070,10 +2070,11 @@
   "motivo": "rede",
   "ids": [
    "https://ifrs.edu.br/editais/edital-proen-no-40-2025-registro-de-projetos-de-ensino-de-apoio-a-inclusao-2026/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2025/12/RETIFICACAO-EDITAL-PROEN-No40_2025.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#0",
    "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#1",
    "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#2",
@@ -2342,8 +2343,8 @@
   "categorias": [
    "Ensino"
   ],
-  "atualizacao": "18/11/2026 14:46",
-  "hash": "09cb69b412ab97c2b9153d3aa059b60ba5703c120653c78f60c02927676ee9dd",
+  "atualizacao": "27/11/2026 15:52",
+  "hash": "b31a48fdb633e1c89a021d25aaef5315fbd667e31fc7ddc3e8ea0a103f8d73da",
   "veredito": {
    "categoria": "outro",
    "publico": "externo",
@@ -4189,33 +4190,6 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/11/ANEXO-IV-MINUTA-DE-CONTRATO-DE-LICENCA-PARA-USO-DE-PROGRAMA-DE-COMPUTADOR.docx#4",
    "https://ifrs.edu.br/wp-content/uploads/2026/11/ANEXO-IV-MINUTA-DE-CONTRATO-DE-LICENCA-PARA-USO-DE-PROGRAMA-DE-COMPUTADOR.docx#5",
    "https://ifrs.edu.br/wp-content/uploads/2026/11/ANEXO-V-TABELA-DE-REFERENCIA-DE-PRECOS-DE-CONTRATACOES-ADICIONAIS.pdf#0"
-  ],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
- "https://ifrs.edu.br/editais/edital-proppi-no-30-2025-selecao-interna-para-inscricao-em-evento-da-anprotec/": {
-  "titulo": "EDITAL PROPPI Nº 30/2025 – SELEÇÃO INTERNA PARA INSCRIÇÃO EM EVENTO DA ANPROTEC",
-  "data": "27/11/2025",
-  "categorias": [
-   "Internos",
-   "Pesquisa"
-  ],
-  "atualizacao": "09/12/2025 17:48",
-  "hash": "5291e71bfbef1e3575cc78689eddcdb7820b1b1d562afe58c04bb13613a0a19c",
-  "veredito": {
-   "categoria": "rede",
-   "publico": "servidores",
-   "evidencia": "Ser pesquisador com ao menos um projeto de Pesquisa e Inovação desenvolvido no IFRS nos últimos 02 (dois) anos.",
-   "motivo": "A seleção é destinada a servidores do IFRS, sem restrição a um campus específico.",
-   "cobertura": 1.0
-  },
-  "entra": true,
-  "motivo": "rede",
-  "ids": [
-   "https://ifrs.edu.br/editais/edital-proppi-no-30-2025-selecao-interna-para-inscricao-em-evento-da-anprotec/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/11/EDITAL-30.2025-SELECAO-DE-SERVIDORES-ANPROTEC-2.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/11/DIVULGACAO-DAS-INSCRICOES-ACEITAS.pdf#0"
   ],
   "objeto": null,
   "falhas": 0,
