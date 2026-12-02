@@ -5,13 +5,13 @@
   "eng-eletronica": 252,
   "esp-educacao": 59,
   "esp-linguagens": 102,
-  "gpi": 200,
+  "gpi": 204,
   "logistica": 176,
   "matematica": 219,
   "operador-computador": 8,
   "tads": 298,
   "tec-admin": 293,
-  "tec-comercio": 203,
+  "tec-comercio": 204,
   "tec-desenv-sistemas": 298,
   "tec-eletronica": 195,
   "tec-manutencao-informatica": 71
@@ -368,12 +368,9 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "13a23a570e83f382",
-   "cursos": [
-    "gpi",
-    "tec-desenv-sistemas"
-   ],
-   "estrutura": "varios_sem_secoes",
+   "chave": "8e31cc0f9b1fd182",
+   "cursos": [],
+   "estrutura": "generico",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -1737,7 +1734,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "2e2c43d3a4f9db92",
+   "chave": "38b4302c00483a4a",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -1764,9 +1761,13 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/categorias/pesquisa/": {
-   "chave": "2f566b889c3fafe6",
-   "cursos": [],
-   "estrutura": "generico",
+   "chave": "e35728cd052282c8",
+   "cursos": [
+    "gpi",
+    "esp-educacao",
+    "esp-linguagens"
+   ],
+   "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -1868,7 +1869,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/edital-no-49-2026-gab-can-processo-seletivo-para-o-curso-de-pos-graduacao-lato-sensu-em-gestao-de-projetos-e-inovacao/": {
-   "chave": "6e2af4388093519b",
+   "chave": "7d2f3898d1fb81e2",
    "cursos": [
     "gpi"
    ],
@@ -3501,6 +3502,15 @@
    "so_ligacao": false,
    "trechos": {}
   },
+  "https://ifrs.edu.br/canoas/projeto-traz-a-tona-experiencias-e-sentimentos-a-partir-do-que-se-carrega-em-uma-mochila/": {
+   "chave": "52b7a89ef5d51910",
+   "cursos": [
+    "tec-comercio"
+   ],
+   "estrutura": "um_curso",
+   "so_ligacao": false,
+   "trechos": {}
+  },
   "https://ifrs.edu.br/canoas/projetos-ambientais-sao-tema-de-parceria-entre-prefeitura-de-canoas-e-campus-do-ifrs/": {
    "chave": "82728898a76fea14",
    "cursos": [],
@@ -3809,7 +3819,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/todas-as-noticias/": {
-   "chave": "781bb22330f3181f",
+   "chave": "b9b8f503695a3f56",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -8489,6 +8499,15 @@
    "so_ligacao": false,
    "trechos": {}
   },
+  "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/10/EDITAL-No-49-2026-GAB-CAN-RESPOSTA-AOS-RECURSOS-AO-RESULTADO-PARCIAL-DA-SEGUNDA-ETAPA-SORTEIO.pdf": {
+   "chave": "cc4377837f15bdda",
+   "cursos": [
+    "gpi"
+   ],
+   "estrutura": "um_curso",
+   "so_ligacao": false,
+   "trechos": {}
+  },
   "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/10/Plano-de-Acao-2027_campus-Canoas-1.pdf": {
    "chave": "3c1c3392b1a85a21",
    "cursos": [],
@@ -9095,7 +9114,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/licenciatura-em-matematica-2/": {
-   "chave": "4eb6c3c404f81a91",
+   "chave": "03b861cd5a8af4a1",
    "cursos": [
     "matematica"
    ],
@@ -9104,7 +9123,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao-12/": {
-   "chave": "9e86ca622db2cfe5",
+   "chave": "e1acaca6c0ba6eee",
    "cursos": [
     "tec-admin"
    ],
@@ -9113,7 +9132,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "62427ac6575fda5d",
+   "chave": "b6c12190fbb1916d",
    "cursos": [
     "tec-admin"
    ],
@@ -9149,7 +9168,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "dd13ca8f5b9db187",
+   "chave": "8b28f833d668aa21",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9158,7 +9177,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "aab3c7d53c18cab4",
+   "chave": "261cdf933efe8518",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9317,7 +9336,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2027/publicacoes/locais-de-prova/": {
-   "chave": "23cf173966883ba5",
+   "chave": "bc682c61ea467099",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
