@@ -119,6 +119,23 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/dispensa-de-licitacao-no-519-2026-manutencao-predial-corretiva-e-preventiva-para-o-ifrs-campus-ibiruba/": {
+  "titulo": "Dispensa de Licitação nº 519/2026 – Manutenção predial corretiva e preventiva para o IFRS – Campus Ibirubá",
+  "data": "02/12/2026",
+  "categorias": [
+   "Dispensa de Licitação",
+   "Licitação"
+  ],
+  "atualizacao": "02/12/2026 10:12",
+  "hash": "7343e06fbe970a5b71d1a37b58b2a85a97f469324a30623ecac7daf007ad7aab",
+  "veredito": null,
+  "entra": false,
+  "motivo": "compra_sem_canoas",
+  "ids": [],
+  "objeto": "manutenção predial corretiva e preventiva para o ifrs – campus ibirubá",
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/dispensa-eletronica-no-291-2025-aquisicao-de-cadeiras-de-rodas-e-macas-hospitalares-para-o-ifrs/": {
   "titulo": "Dispensa Eletrônica nº 291/2025 – Aquisição de Cadeiras de Rodas e Macas Hospitalares para o IFRS",
   "data": "05/12/2025",
@@ -2343,8 +2360,8 @@
   "categorias": [
    "Ensino"
   ],
-  "atualizacao": "27/11/2026 15:52",
-  "hash": "b31a48fdb633e1c89a021d25aaef5315fbd667e31fc7ddc3e8ea0a103f8d73da",
+  "atualizacao": "02/12/2026 15:29",
+  "hash": "127ac56161d49513f1600f41494b87615c3f861cd2ed1a1e5a684847c2ce6195",
   "veredito": {
    "categoria": "outro",
    "publico": "externo",
