@@ -9114,7 +9114,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/licenciatura-em-matematica-2/": {
-   "chave": "ad0dd788931bd090",
+   "chave": "73f442bcd9c5394e",
    "cursos": [
     "matematica"
    ],
@@ -9132,7 +9132,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "eeca063848456935",
+   "chave": "6ffdbacb7a665b45",
    "cursos": [
     "tec-admin"
    ],
@@ -9150,7 +9150,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas-2/": {
-   "chave": "c4b4797470bbc5ec",
+   "chave": "e95acaf214d49eef",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9159,7 +9159,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "a6b7ca380cd74f4d",
+   "chave": "38eba29f8745f5e2",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9168,7 +9168,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "ff917863b37e25a0",
+   "chave": "8b28f833d668aa21",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9186,7 +9186,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-analise-e-desenvolvimento-de-sistemas-11/": {
-   "chave": "1f803ccdc55d60c8",
+   "chave": "0c5ec721ba660eb3",
    "cursos": [
     "tads"
    ],
@@ -9336,7 +9336,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2027/publicacoes/locais-de-prova/": {
-   "chave": "bc682c61ea467099",
+   "chave": "58e84a93405a13f7",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
