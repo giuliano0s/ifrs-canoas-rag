@@ -9105,7 +9105,7 @@
    }
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/bacharelado-em-engenharia-eletronica/": {
-   "chave": "7d13ef02b3aebc33",
+   "chave": "702b2524729bb639",
    "cursos": [
     "eng-eletronica"
    ],
@@ -9114,7 +9114,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/licenciatura-em-matematica-2/": {
-   "chave": "73f442bcd9c5394e",
+   "chave": "03b861cd5a8af4a1",
    "cursos": [
     "matematica"
    ],
@@ -9159,7 +9159,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "38eba29f8745f5e2",
+   "chave": "6f7bc73f499035dc",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9177,7 +9177,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "aab3c7d53c18cab4",
+   "chave": "d20eee15f985f795",
    "cursos": [
     "tec-eletronica"
    ],
