@@ -368,7 +368,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "6058056e9984a38c",
+   "chave": "72992dd1af903d19",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -1734,16 +1734,9 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "38b4302c00483a4a",
-   "cursos": [
-    "gpi",
-    "esp-educacao",
-    "esp-linguagens",
-    "tads",
-    "logistica",
-    "matematica"
-   ],
-   "estrutura": "varios_sem_secoes",
+   "chave": "88bcb5b53fa26c90",
+   "cursos": [],
+   "estrutura": "generico",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -9105,7 +9098,7 @@
    }
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/bacharelado-em-engenharia-eletronica/": {
-   "chave": "702b2524729bb639",
+   "chave": "7d13ef02b3aebc33",
    "cursos": [
     "eng-eletronica"
    ],
@@ -9114,7 +9107,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/licenciatura-em-matematica-2/": {
-   "chave": "03b861cd5a8af4a1",
+   "chave": "4eb6c3c404f81a91",
    "cursos": [
     "matematica"
    ],
@@ -9132,7 +9125,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "6ffdbacb7a665b45",
+   "chave": "3da46ad0734fd608",
    "cursos": [
     "tec-admin"
    ],
@@ -9141,7 +9134,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-comercio/": {
-   "chave": "c31b17a6a03fed4d",
+   "chave": "951832020de803f4",
    "cursos": [
     "tec-comercio"
    ],
@@ -9177,7 +9170,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "d20eee15f985f795",
+   "chave": "aab3c7d53c18cab4",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9186,7 +9179,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-analise-e-desenvolvimento-de-sistemas-11/": {
-   "chave": "0c5ec721ba660eb3",
+   "chave": "9437dc21e3f7b156",
    "cursos": [
     "tads"
    ],

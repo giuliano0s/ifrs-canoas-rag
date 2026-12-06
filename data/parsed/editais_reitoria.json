@@ -136,35 +136,6 @@
   "falhas": 0,
   "tentativas": 0
  },
- "https://ifrs.edu.br/editais/dispensa-eletronica-no-291-2025-aquisicao-de-cadeiras-de-rodas-e-macas-hospitalares-para-o-ifrs/": {
-  "titulo": "Dispensa Eletrônica nº 291/2025 – Aquisição de Cadeiras de Rodas e Macas Hospitalares para o IFRS",
-  "data": "05/12/2025",
-  "categorias": [
-   "Dispensa de Licitação",
-   "Licitação"
-  ],
-  "atualizacao": "18/12/2025 13:32",
-  "hash": "24812bdaf404da4c420ed37fed1e5882958366668545c7d3a9fe8bb3e68d916d",
-  "veredito": {
-   "categoria": "canoas",
-   "publico": "externo",
-   "evidencia": "Item 01 (Cadeira de rodas) - 01 unidade e Item 02 (kit maca hospitalar + escada) - 01 unidade no NAPNE Campus Canoas Rua Maria Zélia Carneiro de Figueiredo, 870-A. Bairro Igara III – Canoas/RS – CEP 92.412-240",
-   "motivo": "A aquisição prevê unidades de equipamentos destinadas especificamente ao Campus Canoas.",
-   "cobertura": 1.0
-  },
-  "entra": true,
-  "motivo": "canoas",
-  "ids": [
-   "https://ifrs.edu.br/editais/dispensa-eletronica-no-291-2025-aquisicao-de-cadeiras-de-rodas-e-macas-hospitalares-para-o-ifrs/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/AVISO-DE-CONTRATACAO-DIRETA-DISPENSA-No-291-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/TERMO-DE-REFERENCIA-DISPENSA-No-291-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/TERMO-DE-REFERENCIA-DISPENSA-No-291-2025.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/relatorio-dispensa-15814106007382025-1.pdf#0"
-  ],
-  "objeto": "aquisição de cadeiras de rodas e macas hospitalares para o ifrs",
-  "falhas": 0,
-  "tentativas": 0
- },
  "https://ifrs.edu.br/editais/edital-01-2026-processo-seletivo-simplificado-para-contratacao-de-estagiarios-vagas-alvorada-gramado-porto-alegre-e-reitoria/": {
   "titulo": "EDITAL DGP-01/2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE ESTAGIÁRIOS, VAGAS: ALVORADA, GRAMADO, PORTO ALEGRE E REITORIA",
   "data": "02/03/2026",
@@ -1985,38 +1956,6 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/10/COPPID-__-IFRS-resultado-preliminar-Fiscais.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/Resultado-Final-Selecao-Fiscais.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/Edital_PROEN_n_27_2026_esultado_final_edital_fiscais-ASSINADO.pdf#0"
-  ],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
- "https://ifrs.edu.br/editais/edital-proen-no-37-2025-fluxo-continuo-permanente-de-projetos-de-ensino/": {
-  "titulo": "EDITAL PROEN Nº 37/2025 – FLUXO CONTÍNUO PERMANENTE DE PROJETOS DE ENSINO",
-  "data": "05/12/2025",
-  "categorias": [
-   "Ensino"
-  ],
-  "atualizacao": "05/12/2025 15:19",
-  "hash": "bc20d4a8d1638a83dc809a8a9a91e7532601157cd9cf4dfc9cc5244f0abdfd3b",
-  "veredito": {
-   "categoria": "rede",
-   "publico": "estudantes_e_servidores",
-   "evidencia": "estudantes regularmente matriculados na Instituição;",
-   "motivo": "O edital é institucional e permite a participação de estudantes e servidores de qualquer campus do IFRS.",
-   "cobertura": 1.0
-  },
-  "entra": true,
-  "motivo": "rede",
-  "ids": [
-   "https://ifrs.edu.br/editais/edital-proen-no-37-2025-fluxo-continuo-permanente-de-projetos-de-ensino/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-No-37-2025-FLUXO-CONTINUO-DE-PROJETOS-DE-ENSINO.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-No-37-2025-FLUXO-CONTINUO-DE-PROJETOS-DE-ENSINO.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-No-37-2025-FLUXO-CONTINUO-DE-PROJETOS-DE-ENSINO.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-No-37-2025-FLUXO-CONTINUO-DE-PROJETOS-DE-ENSINO.pdf#3",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-TUTORIAL-DE-SUBMISSAO-DE-PROPOSTAS-MODULO-ENSINO-SIGAA.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-TUTORIAL-DE-SUBMISSAO-DE-PROPOSTAS-MODULO-ENSINO-SIGAA.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-II-RELATORIO-DO-ESTUDANTE-VOLUNTARIO.docx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-III-CARTA-DE-INTENCAO-DE-INSTITUICAO-PARCEIRA.docx#0"
   ],
   "objeto": null,
   "falhas": 0,
