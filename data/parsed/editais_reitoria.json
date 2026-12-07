@@ -4152,6 +4152,33 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/edital-proppi-no-26-2026-selecao-de-grupo-de-pesquisa-para-envio-de-proposta-institucional-a-chamada-publica-de-unidades-embrapii-01-2026-credenciamento-de-unidades-embrapii-em-institutos-federais-d/": {
+  "titulo": "EDITAL PROPPI Nº 26/2026  SELEÇÃO DE GRUPO DE PESQUISA PARA ENVIO DE PROPOSTA INSTITUCIONAL À CHAMADA PÚBLICA DE UNIDADES EMBRAPII 01/2026: CREDENCIAMENTO DE UNIDADES EMBRAPII EM INSTITUTOS FEDERAIS DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA",
+  "data": "07/12/2026",
+  "categorias": [
+   "Internos",
+   "Pesquisa"
+  ],
+  "atualizacao": "07/12/2026 15:10",
+  "hash": "38978fb68714b3def8603f490e4b3c12cb9c55d28a38230b3ba54b69c73b1aa3",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "servidores",
+   "evidencia": "São elegíveis Grupos de Pesquisa certificados pelo IFRS",
+   "motivo": "O edital seleciona grupos de pesquisa certificados pelo IFRS, sem restringir a um campus específico.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proppi-no-26-2026-selecao-de-grupo-de-pesquisa-para-envio-de-proposta-institucional-a-chamada-publica-de-unidades-embrapii-01-2026-credenciamento-de-unidades-embrapii-em-institutos-federais-d/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-26_2026-SELECAO-DE-GRUPO-DE-PESQUISA-PARA-ENVIO-DE-PROPOSTA-INSTITUCIONAL-A-CHAMADA-PUBLICA-DE-UNIDADES-EMBRAPII.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-26_2026-SELECAO-DE-GRUPO-DE-PESQUISA-PARA-ENVIO-DE-PROPOSTA-INSTITUCIONAL-A-CHAMADA-PUBLICA-DE-UNIDADES-EMBRAPII.pdf#1"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-proppi-no-31-2025-apoio-a-apresentacao-de-trabalhos-em-eventos-cientificos-no-ambito-da-pesquisa-e-inovacao/": {
   "titulo": "EDITAL PROPPI Nº 31/2025 – APOIO À APRESENTAÇÃO DE TRABALHOS EM EVENTOS CIENTÍFICOS NO ÂMBITO DA PESQUISA E INOVAÇÃO",
   "data": "19/12/2025",
