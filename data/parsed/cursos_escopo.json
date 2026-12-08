@@ -6,12 +6,12 @@
   "esp-educacao": 59,
   "esp-linguagens": 102,
   "gpi": 204,
-  "logistica": 176,
+  "logistica": 175,
   "matematica": 219,
   "operador-computador": 8,
   "tads": 298,
-  "tec-admin": 293,
-  "tec-comercio": 204,
+  "tec-admin": 292,
+  "tec-comercio": 206,
   "tec-desenv-sistemas": 298,
   "tec-eletronica": 195,
   "tec-manutencao-informatica": 71
@@ -368,7 +368,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "f4e0f4c9b31d59b4",
+   "chave": "dfd4797b7688b52d",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -1734,9 +1734,16 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "88bcb5b53fa26c90",
-   "cursos": [],
-   "estrutura": "generico",
+   "chave": "b33b8b0dce34091c",
+   "cursos": [
+    "gpi",
+    "esp-educacao",
+    "esp-linguagens",
+    "tads",
+    "logistica",
+    "matematica"
+   ],
+   "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -1754,7 +1761,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/categorias/pesquisa/": {
-   "chave": "e35728cd052282c8",
+   "chave": "daabb649138e70af",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -1862,7 +1869,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/edital-no-49-2026-gab-can-processo-seletivo-para-o-curso-de-pos-graduacao-lato-sensu-em-gestao-de-projetos-e-inovacao/": {
-   "chave": "7d2f3898d1fb81e2",
+   "chave": "d00a55a1faa033d9",
    "cursos": [
     "gpi"
    ],
@@ -3812,7 +3819,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/todas-as-noticias/": {
-   "chave": "d4c57e5b410f036f",
+   "chave": "3631e424617e0a62",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -7970,7 +7977,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf": {
-   "chave": "56716af88b5892a4",
+   "chave": "9987969921bfc8e4",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -9025,6 +9032,17 @@
    "so_ligacao": false,
    "trechos": {}
   },
+  "https://ingresso.ifrs.edu.br/2025/wp-content/uploads/sites/35/2025/02/EDITAL-No-9-2025-EDITAL-DE-VAGAS-NAO-PREENCHIDAS-PARA-INGRESSO-DISCENTE-NO-SEMESTRE-2025-1.pdf": {
+   "chave": "029295b631994701",
+   "cursos": [
+    "tec-comercio",
+    "logistica",
+    "matematica"
+   ],
+   "estrutura": "varios_sem_secoes",
+   "so_ligacao": false,
+   "trechos": {}
+  },
   "https://ingresso.ifrs.edu.br/2026-2/wp-content/uploads/sites/38/2026/04/EDITAL-No-7-2026-EDITAL-DE-INGRESSO-DE-ESTUDANTES-NO-SEGUNDO-SEMESTRE-DE-2026-2.pdf": {
    "chave": "7c1c4ad992e2cea3",
    "cursos": [
@@ -9061,41 +9079,13 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026-2/wp-content/uploads/sites/38/2026/07/EDITAL-No-12-2026-EDITAL-DO-PROCESSO-SELETIVO-DE-VAGAS-NAO-PREENCHIDAS-2026-2.pdf": {
-   "chave": "76c46ccfa5f2410c",
+   "chave": "c729454becbf4415",
    "cursos": [
-    "tec-admin",
     "logistica"
    ],
-   "estrutura": "varios_com_secoes",
+   "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
-   "trechos": {
-    "0bd49725c45b69b1": null,
-    "10e4fe8e58a6da76": null,
-    "1e1eb20addf4cb87": null,
-    "28a8d4dc4edc92ba": null,
-    "2b582f5bbab268ae": null,
-    "2d272cf9c769c560": null,
-    "436d0dd4ac618cbb": null,
-    "58b7730ba06bc60d": null,
-    "6f19408006d6943c": null,
-    "7145b2e2d0d14a0f": null,
-    "77fcffeb096898c7": null,
-    "97f5262bae302882": null,
-    "9968a71c9b5303b7": null,
-    "a82bfbdcebcd986a": null,
-    "b674e5eceab69d7a": null,
-    "b7317a878d6bb9f7": null,
-    "c8e436caa80e8d92": null,
-    "c98da1369f1ebdeb": null,
-    "d4cbdb4725f898e9": null,
-    "d8aa8f0b5d97594c": null,
-    "d9808b6652c1504b": "logistica",
-    "dad62c20fc86c089": null,
-    "dd2fedcac7ceb88b": null,
-    "dd3755929d56e5e3": null,
-    "e34b7a9a7d9af054": null,
-    "f254ddd2ab269d29": "tec-admin"
-   }
+   "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/bacharelado-em-engenharia-eletronica/": {
    "chave": "7d13ef02b3aebc33",
@@ -9143,7 +9133,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas-2/": {
-   "chave": "63eb99310aa46b44",
+   "chave": "e95acaf214d49eef",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9152,7 +9142,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "6f7bc73f499035dc",
+   "chave": "a6b7ca380cd74f4d",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9161,7 +9151,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "4836e5618e58ad97",
+   "chave": "ff917863b37e25a0",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9170,7 +9160,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "aab3c7d53c18cab4",
+   "chave": "08dfbc7c0040131f",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9188,7 +9178,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-logistica-2/": {
-   "chave": "b1b309fac4744f1b",
+   "chave": "80d5aa8353fdc3d9",
    "cursos": [
     "logistica"
    ],
@@ -9253,51 +9243,38 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/wp-content/uploads/sites/37/2025/10/Candidato-Vaga-ENEM.pdf": {
-   "chave": "96ebe9498cbc3184",
+   "chave": "8f45eb9643371d4d",
    "cursos": [
     "tads",
-    "tec-admin",
     "logistica",
-    "automacao",
     "matematica",
-    "eng-eletronica",
-    "eng-mecanica"
+    "eng-eletronica"
    ],
    "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/wp-content/uploads/sites/37/2025/10/Candidato-Vaga-Prova.pdf": {
-   "chave": "e8169198b17d39dc",
+   "chave": "14daf50ef15a1a55",
    "cursos": [
     "tads",
     "tec-desenv-sistemas",
-    "tec-manutencao-informatica",
     "tec-admin",
     "tec-eletronica",
     "logistica",
-    "automacao",
     "matematica",
-    "eng-eletronica",
-    "eng-mecanica"
+    "eng-eletronica"
    ],
-   "estrutura": "varios_com_secoes",
+   "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
-   "trechos": {
-    "0d486753e9abe17f": null,
-    "13e4d51d4b9b2855": null,
-    "24a106a6d8813c54": null,
-    "649376d222c5a1f8": null,
-    "9fa5f6dd0829fa15": null,
-    "bafb7f065a4d3404": null
-   }
+   "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/wp-content/uploads/sites/37/2025/10/Candidato-Vaga-Sorteio.pdf": {
-   "chave": "12fb5a72657cc173",
+   "chave": "778fed4e98eb7e9d",
    "cursos": [
     "tec-comercio"
    ],
-   "estrutura": "varios_sem_secoes",
+   "estrutura": "um_curso",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -9384,45 +9361,38 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2027/wp-content/uploads/sites/39/2026/10/CANDIDATO-VAGA-ENEM.pdf": {
-   "chave": "0f2a2c1b95e26ce3",
+   "chave": "6a9d2096b7f15cd9",
    "cursos": [
     "tads",
-    "tec-admin",
     "logistica",
-    "automacao",
     "matematica",
-    "eng-eletronica",
-    "eng-mecanica"
+    "eng-eletronica"
    ],
    "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2027/wp-content/uploads/sites/39/2026/10/CANDIDATO-VAGA-PROVA.pdf": {
-   "chave": "a4317a1c062955c6",
+   "chave": "799ea139a9ec08b8",
    "cursos": [
     "tads",
     "tec-desenv-sistemas",
-    "tec-manutencao-informatica",
     "tec-admin",
     "tec-eletronica",
     "logistica",
-    "automacao",
     "matematica",
-    "eng-eletronica",
-    "eng-mecanica"
+    "eng-eletronica"
    ],
    "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2027/wp-content/uploads/sites/39/2026/10/CANDIDATO-VAGA-SORTEIO.pdf": {
-   "chave": "7e4907f93ef0659f",
+   "chave": "3fe48459c5ac83ea",
    "cursos": [
-    "tec-admin",
     "tec-comercio"
    ],
-   "estrutura": "varios_sem_secoes",
+   "estrutura": "um_curso",
    "so_ligacao": false,
    "trechos": {}
   },
