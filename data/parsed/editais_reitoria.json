@@ -204,8 +204,8 @@
    "Internos",
    "Pesquisa"
   ],
-  "atualizacao": "03/11/2026 16:22",
-  "hash": "205ef65042c681b59326570989bd084676c0f7caadf592e519e3fd7b8a47e7e5",
+  "atualizacao": "08/12/2026 22:48",
+  "hash": "0cfebba69fa307ee6ba59631194cd511f655b09b37aee92941db29756e97a46f",
   "veredito": {
    "categoria": "canoas",
    "publico": "estudantes_e_servidores",
@@ -229,7 +229,9 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_PRELIMINAR_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docx.pdf#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_PRELIMINAR_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docx.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_FINAL_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docxass.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_FINAL_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docxass.pdf#1"
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_FINAL_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docxass.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Cpia_de_DIVULGAO__DA_CLASSIFICAO_PARCIAL_DAS_PROPOSTAS__EDITAL_PROPPI_07.20ASS.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Cpia_de_DIVULGAO__DA_CLASSIFICAO_PARCIAL_DAS_PROPOSTAS__EDITAL_PROPPI_07.20ASS.pdf#1"
   ],
   "objeto": null,
   "falhas": 0,
@@ -922,8 +924,8 @@
   "categorias": [
    "Gabinete"
   ],
-  "atualizacao": "04/12/2026 14:30",
-  "hash": "3298a1f8c54509e25a8ec99e439c58d05d98efbae77c7aa6308845445bc1e8b7",
+  "atualizacao": "09/12/2026 09:29",
+  "hash": "597174e98fa95ff0721e14d8c79fe5045e531c967839b9cd8c155fc56be77654",
   "veredito": {
    "categoria": "outro",
    "publico": "empresas",
@@ -1961,52 +1963,6 @@
   "falhas": 0,
   "tentativas": 0
  },
- "https://ifrs.edu.br/editais/edital-proen-no-38-2025-processo-seletivo-simplificado-de-contratacao-de-professor-formador-para-o-plano-nacional-de-formacao-de-professores-da-educacao-basica-parfor/": {
-  "titulo": "EDITAL PROEN Nº 38/2025 – PROCESSO SELETIVO SIMPLIFICADO DE CONTRATAÇÃO DE PROFESSOR FORMADOR PARA O PLANO NACIONAL DE FORMAÇÃO DE PROFESSORES DA EDUCAÇÃO BÁSICA – PARFOR",
-  "data": "08/12/2025",
-  "categorias": [
-   "Ensino",
-   "Externos"
-  ],
-  "atualizacao": "22/12/2025 11:54",
-  "hash": "3b7ff8fb430614efb4a4914ff1de9bbe5f2fb20cd609d747dc0203f6086d24da",
-  "veredito": {
-   "categoria": "outro",
-   "publico": "externo",
-   "evidencia": "O presente Processo Seletivo tem por objetivo selecionar docente para atuar no curso de Licenciatura em Pedagogia/Parfor - Campus Bento Gonçalves.",
-   "motivo": "O edital restringe a vaga ao curso ofertado no Campus Bento Gonçalves, sem conteúdo próprio ou participação de Canoas.",
-   "cobertura": 1.0
-  },
-  "entra": false,
-  "motivo": "outro",
-  "ids": [],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
- "https://ifrs.edu.br/editais/edital-proen-no-39-2025-auxilio-aos-estudantes-do-campus-erechim-atingidos-pela-tempestade-de-granizo-de-23-de-novembro-de-2025/": {
-  "titulo": "EDITAL PROEN Nº 39/2025 – AUXÍLIO AOS ESTUDANTES DO CAMPUS ERECHIM ATINGIDOS PELA TEMPESTADE DE GRANIZO DE 23 DE NOVEMBRO DE 2025",
-  "data": "08/12/2025",
-  "categorias": [
-   "Ensino",
-   "Internos"
-  ],
-  "atualizacao": "19/12/2025 11:48",
-  "hash": "46ed2b42562616e3334ae9e0e111a88d2afd9db6eb284994eeab7ab6bb59301e",
-  "veredito": {
-   "categoria": "canoas",
-   "publico": "estudantes",
-   "evidencia": "Estudantes regularmente matriculados nos cursos técnicos de nível médio, superiores de graduação e pós-graduação do IFRS - Campus Erechim, na modalidade presencial, que pertençam a grupo familiar que teve sua residência parcial ou totalmente danificada pela tempestade, situação que deverá ser devidamente comprovada nos termos deste edital.",
-   "motivo": "O edital é específico para estudantes do Campus Erechim, não abrangendo o Campus Canoas.",
-   "cobertura": 1.0
-  },
-  "entra": false,
-  "motivo": "canoas_contradito",
-  "ids": [],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
  "https://ifrs.edu.br/editais/edital-proen-no-40-2025-registro-de-projetos-de-ensino-de-apoio-a-inclusao-2026/": {
   "titulo": "EDITAL PROEN Nº 40/2025 – REGISTRO DE PROJETOS DE ENSINO DE APOIO À INCLUSÃO 2026",
   "data": "12/12/2025",
@@ -2065,8 +2021,8 @@
   "categorias": [
    "Ensino"
   ],
-  "atualizacao": "04/12/2026 15:55",
-  "hash": "c4559f5db8096234202703cc2ca519dcc78f0acd86214a6cad9209e21f326546",
+  "atualizacao": "08/12/2026 17:04",
+  "hash": "d6e8a40af77f59e749845e60d2668d11217ad7cde22a1de59f4b4481c72bd47f",
   "veredito": {
    "categoria": "canoas",
    "publico": "estudantes_e_servidores",
@@ -2096,7 +2052,13 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/09/ANEXO-V-TUTORIAL-DE-SUBMISSAO-DE-PROPOSTAS-NO-MODULO-ENSINO-SIGAA.pdf#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/ANEXO-V-TUTORIAL-DE-SUBMISSAO-DE-PROPOSTAS-NO-MODULO-ENSINO-SIGAA.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgacao-preliminar-das-propostas-homologadas.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/RESULTADO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-2.pdf#0"
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/RESULTADO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-2.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Resultado_final_das_propostas_homologadas_-_Retificao_08_12_2026.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgao_da_classificao_preliminar_-_Edital_PROEN_23_2026-1.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgao_da_classificao_preliminar_-_Edital_PROEN_23_2026-1.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgao_da_classificao_preliminar_-_Edital_PROEN_23_2026-1.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgao_da_classificao_preliminar_-_Edital_PROEN_23_2026-1.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Divulgao_da_classificao_preliminar_-_Edital_PROEN_23_2026-1.pdf#4"
   ],
   "objeto": null,
   "falhas": 0,
@@ -2258,8 +2220,8 @@
   "categorias": [
    "Ensino"
   ],
-  "atualizacao": "12/11/2026 10:12",
-  "hash": "f4e8c36d5143646ae4f6ecd7f1ef4216fb1744d92516ab13d5e309037daa297b",
+  "atualizacao": "09/12/2026 10:18",
+  "hash": "89e3c2e6a0a004012b5f9db5519bf06bd2f1c19669876af3196be1cd1d9a079b",
   "veredito": {
    "categoria": "canoas",
    "publico": "estudantes_e_servidores",
@@ -2337,6 +2299,62 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/11/EDITAL-34-PROEN-DE-CONCESSAO-DE-AUXILIO-FINANCEIRO-A-PARTICIPACAO-DO-XXXII.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/11/EDITAL-34-PROEN-DE-CONCESSAO-DE-AUXILIO-FINANCEIRO-A-PARTICIPACAO-DO-XXXII.pdf#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/11/Edital-34-resultado-23-11-2026.pdf#0"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proen-no35-2026-edital-de-apoio-aos-estudantes-para-participacao-em-olimpiadas-do-conhecimento/": {
+  "titulo": "EDITAL PROEN Nº35/ 2026 – EDITAL DE APOIO AOS ESTUDANTES PARA PARTICIPAÇÃO EM OLIMPÍADAS DO CONHECIMENTO",
+  "data": "09/12/2026",
+  "categorias": [
+   "Ensino"
+  ],
+  "atualizacao": "09/12/2026 10:18",
+  "hash": "ddeaa134f7e0159746de92e750c366e6f214d98ad8ae3c565a5d2db991e21f39",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes",
+   "evidencia": "incentivar e apoiar a participação de estudantes dos cursos técnicos e superiores de graduação do IFRS, regularmente matriculados",
+   "motivo": "O edital é destinado a estudantes regularmente matriculados em qualquer campus do IFRS.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proen-no35-2026-edital-de-apoio-aos-estudantes-para-participacao-em-olimpiadas-do-conhecimento/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-35.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-35.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-35.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-I.docx#0"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proen-no36-2026-edital-de-apoio-aos-estudantes-para-participacao-em-eventos-no-exterior-que-nao-se-enquadrem-como-eventos-cientificos-de-extensao-ou-olimpiadas-do-conhecimento/": {
+  "titulo": "EDITAL PROEN Nº36/2026 – EDITAL DE APOIO AOS ESTUDANTES PARA PARTICIPAÇÃO EM EVENTOS NO EXTERIOR QUE NÃO SE ENQUADREM COMO EVENTOS CIENTÍFICOS, DE EXTENSÃO OU OLIMPÍADAS DO CONHECIMENTO",
+  "data": "09/12/2026",
+  "categorias": [
+   "Ensino"
+  ],
+  "atualizacao": "09/12/2026 10:30",
+  "hash": "c4c87c90a66734f503f1650d3d671174eb4ed0d981e32275237fbeb9b1158766",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes",
+   "evidencia": "incentivar e apoiar a participação de estudantes dos cursos técnicos e superiores de graduação do IFRS, regularmente matriculados",
+   "motivo": "O edital é destinado a estudantes regularmente matriculados em qualquer unidade do IFRS, incluindo o Campus Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proen-no36-2026-edital-de-apoio-aos-estudantes-para-participacao-em-eventos-no-exterior-que-nao-se-enquadrem-como-eventos-cientificos-de-extensao-ou-olimpiadas-do-conhecimento/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-36.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-36.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-36.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-I-Eventos-no-Exterior.docx#0"
   ],
   "objeto": null,
   "falhas": 0,
@@ -3033,8 +3051,8 @@
    "Extensão",
    "Internos"
   ],
-  "atualizacao": "03/11/2026 11:04",
-  "hash": "6594f30fef4f96dc53d5395bd313c97eaf2eb96047b1989c4b58208f4303cc4c",
+  "atualizacao": "08/12/2026 18:09",
+  "hash": "3cabd6800a363d923e36d4e1af9547454a03f32acc0e9691b6df7c8c9d1abb32",
   "veredito": {
    "categoria": "canoas",
    "publico": "servidores",
@@ -3055,7 +3073,8 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/09/Anexo-III__Retificado_Edital-No-35_2026-AUXILIO-INSTITUCIONAL-A-EXTENSAO-2027-1.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/Anexo-III__Retificado_Edital-No-35_2026-AUXILIO-INSTITUCIONAL-A-EXTENSAO-2027-1.pdf#3",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/Homologacao-Preliminar_Edital-35_2026_Auxilio-Institucional-a-Extensao-2027-assinado.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Homologacao-Final_Retificacao-02_Edital-35_2026_Auxilio-Institucional-a-Extensao-2027.docx.pdf#0"
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Homologacao-Final_Retificacao-02_Edital-35_2026_Auxilio-Institucional-a-Extensao-2027.docx.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Classificao_Parcial_Edital_35_2026_Auxlio_Institucional__Extenso_2027.docx.pdf#0"
   ],
   "objeto": null,
   "falhas": 0,
@@ -3199,8 +3218,8 @@
    "Extensão",
    "Externos"
   ],
-  "atualizacao": "17/11/2026 15:28",
-  "hash": "8adc3a17a81633ec10c1523aa1029d632c131117925d32fbc534fd8037c1e9d5",
+  "atualizacao": "09/12/2026 10:25",
+  "hash": "832bf84ad5f64a5cae0833804ff4133731ad8c05b6c49138654b74abe8fb327c",
   "veredito": {
    "categoria": "outro",
    "publico": "externo",
@@ -3926,8 +3945,8 @@
    "Internos",
    "Pesquisa"
   ],
-  "atualizacao": "10/11/2026 15:49",
-  "hash": "85ed34651bba0829e3a7d157e41d3c1f920621dedf5d0f15c34c22e745808af5",
+  "atualizacao": "08/12/2026 22:50",
+  "hash": "598fdacdc997cb3fe312eba3a1d50300c118c92cfaa8b3d5fb00db0ec1411bd2",
   "veredito": {
    "categoria": "canoas",
    "publico": "estudantes_e_servidores",
@@ -3953,7 +3972,10 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#3"
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#4",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGACAO-FINAL-DAS-PROPOSTAS-HOMOLOGADAS-EDITAL-PROPPI-19.2026-VF-Retificado-em-10_11_2026.docx-1.pdf#5",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/CLASSIFICACAO-PARCIAL-DAS-PROPOSTAS-ass.pdf#0"
   ],
   "objeto": null,
   "falhas": 0,
