@@ -368,7 +368,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "113f2fc1fa86cd5b",
+   "chave": "d075d7b67f0deb35",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -3316,6 +3316,13 @@
    "so_ligacao": false,
    "trechos": {}
   },
+  "https://ifrs.edu.br/canoas/premiados-na-3a-olimpiada-de-professores-de-matematica-do-brasil/": {
+   "chave": "d751680fca347a0b",
+   "cursos": [],
+   "estrutura": "generico",
+   "so_ligacao": false,
+   "trechos": {}
+  },
   "https://ifrs.edu.br/canoas/primeiro-encontro-de-engenheiras-do-ifrs-recebe-inscricoes/": {
    "chave": "a98a36dba0c51a46",
    "cursos": [
@@ -3830,7 +3837,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/todas-as-noticias/": {
-   "chave": "3631e424617e0a62",
+   "chave": "873b5a1ee5525b2c",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -9099,7 +9106,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/bacharelado-em-engenharia-eletronica/": {
-   "chave": "99676389b3a54eeb",
+   "chave": "7d13ef02b3aebc33",
    "cursos": [
     "eng-eletronica"
    ],
@@ -9135,7 +9142,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-comercio/": {
-   "chave": "901dca99f70defcc",
+   "chave": "c31b17a6a03fed4d",
    "cursos": [
     "tec-comercio"
    ],
@@ -9153,7 +9160,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "6f7bc73f499035dc",
+   "chave": "bed9d583ee4a7397",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9162,7 +9169,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "8b28f833d668aa21",
+   "chave": "916facfd1312d3ce",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9180,7 +9187,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-analise-e-desenvolvimento-de-sistemas-11/": {
-   "chave": "1d528fe2e9998cac",
+   "chave": "0c5ec721ba660eb3",
    "cursos": [
     "tads"
    ],

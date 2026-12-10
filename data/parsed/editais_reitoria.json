@@ -3218,8 +3218,8 @@
    "Extensão",
    "Externos"
   ],
-  "atualizacao": "09/12/2026 10:25",
-  "hash": "832bf84ad5f64a5cae0833804ff4133731ad8c05b6c49138654b74abe8fb327c",
+  "atualizacao": "10/12/2026 17:01",
+  "hash": "0051fd08691c406e7ecbeffee16d88630804bca94cc00b58fea769704450d3c6",
   "veredito": {
    "categoria": "outro",
    "publico": "externo",
@@ -4423,6 +4423,41 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/11/ANEXO-IV-Modelo-de-proposta-comercial.docx#0"
   ],
   "objeto": "aquisição de gêneros alimentícios prontos para o consumo, destinado ao atendimento do programa nacional de alimentação escolar (pnae), no âmbito do ifrs",
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/pregao-eletronico-srp-no-427-2026-aquisicao-de-material-esportivo-para-o-ifrs/": {
+  "titulo": "Pregão Eletrônico (SRP) nº 427/2026 – Aquisição de Material Esportivo para o IFRS",
+  "data": "10/12/2026",
+  "categorias": [],
+  "atualizacao": "10/12/2026 13:44",
+  "hash": "bc15b4e5608efc71ef8901a7705cc13be279b1ed5599587b524c9cbe8841d664",
+  "veredito": {
+   "categoria": "canoas",
+   "publico": "empresas",
+   "evidencia": "Campus Canoas (UASG 158265)",
+   "motivo": "A aquisição é uma compra para os campi do IFRS e inclui explicitamente o Campus Canoas como órgão participante.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "canoas",
+  "ids": [
+   "https://ifrs.edu.br/editais/pregao-eletronico-srp-no-427-2026-aquisicao-de-material-esportivo-para-o-ifrs/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Edital_Pregao_Eletronico_427-2026_SRP_Material_Esportivo-4.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#4",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#5",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#6",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#7",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#8",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#9",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Minuta_ARP_Material_Esportivo-3.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Minuta_ARP_Material_Esportivo-3.pdf#1"
+  ],
+  "objeto": "aquisição de material esportivo para o ifrs",
   "falhas": 0,
   "tentativas": 0
  },
