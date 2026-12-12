@@ -23,8 +23,8 @@
    "Concorrência",
    "Licitação"
   ],
-  "atualizacao": "18/11/2026 15:14",
-  "hash": "366bd33876875f6dec2e616288f5df244aa35d5c54ceaf9ca424c303f1381f77",
+  "atualizacao": "12/12/2026 09:50",
+  "hash": "f460d3666fa35f666d5de8c21542578bb5c6e61b0d9ec0beb28f011a9c3b0984",
   "veredito": {
    "categoria": "canoas",
    "publico": "empresas",
@@ -41,20 +41,27 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJEXECUTIVO-FELIZ.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-1.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-1.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-1.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-2.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-3.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJETO-EXECUTIVO-OSORIO-PARTE-4.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/PROJEXECUTIVO-VERANOPOLIS.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-1-SALAS-DE-AULA-FARROUPILHA.xlsx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-2-PORTICO-FELIZ-1.xlsx#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-1-SALAS-DE-AULA-FARROUPILHA.xlsx#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-3-SALAS-DE-AULA-OSORIO.xlsx#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-3-SALAS-DE-AULA-OSORIO.xlsx#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-4-COMPLEXO-VERANOPOLIS.xlsx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-4-COMPLEXO-VERANOPOLIS.xlsx#1",
-   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ITEM-4-COMPLEXO-VERANOPOLIS.xlsx#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ANEXO-III-modelo-de-proposta-comercial.docx#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ANEXO-IV-modelo-de-vistoria.docx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ANEXO-V-CARTA-DE-ANUENCIA-PROFISSIONAL.docx#0"
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/EDITAVEL-ANEXO-V-CARTA-DE-ANUENCIA-PROFISSIONAL.docx#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/RELATORIO-JULGAMENTO-ITEM1.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/RELATORIO-JULGAMENTO-ITEM2.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/RELATORIO-JULGAMENTO-ITEM3.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/RELATORIO-JULGAMENTO-ITEM4.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/HOMOLOGACAO-ITEM1.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/HOMOLOGACAO-ITEM2.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/HOMOLOGACAO-ITEM3.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/10/HOMOLOGACAO-ITEM4.pdf#0"
   ],
   "objeto": "concorrência nº 404/2026: contratação de empresas para realização de obras nos campi do ifrs: farroupilha, feliz, osório e veranópolis",
   "falhas": 0,
@@ -4429,9 +4436,12 @@
  "https://ifrs.edu.br/editais/pregao-eletronico-srp-no-427-2026-aquisicao-de-material-esportivo-para-o-ifrs/": {
   "titulo": "Pregão Eletrônico (SRP) nº 427/2026 – Aquisição de Material Esportivo para o IFRS",
   "data": "10/12/2026",
-  "categorias": [],
-  "atualizacao": "11/12/2026 11:10",
-  "hash": "b04d5aa688330ee6d78c64fd0669cefb565a440b73fcaf997bf56243e8c2edf8",
+  "categorias": [
+   "Licitação",
+   "Pregão Eletrônico"
+  ],
+  "atualizacao": "12/12/2026 10:07",
+  "hash": "2d40625c745ed6c5998a55805c7de208c974550d529afe1f26ebd464e66c71a2",
   "veredito": {
    "categoria": "canoas",
    "publico": "empresas",
@@ -4453,7 +4463,6 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#6",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#7",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#8",
-   "https://ifrs.edu.br/wp-content/uploads/2026/12/Termo-de-Referencia-Material-Esportivo-Pos-parecer.pdf#9",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/Minuta_ARP_Material_Esportivo-3.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/Minuta_ARP_Material_Esportivo-3.pdf#1"
   ],
@@ -4736,8 +4745,8 @@
    "Licitação",
    "Pregão Eletrônico"
   ],
-  "atualizacao": "03/11/2026 09:32",
-  "hash": "6e0298e650c431818233053e72f6475b693e8af73742970c58868be98ab3e2d6",
+  "atualizacao": "12/12/2026 09:40",
+  "hash": "fcac3d4d6cb724e8ccca66a441e45ac650e541bde710089b65f754b58b191249",
   "veredito": null,
   "entra": false,
   "motivo": "compra_sem_canoas",
@@ -4766,6 +4775,23 @@
   "motivo": "outro",
   "ids": [],
   "objeto": "contratação de empresa especializada na prestação de serviços de manutenção de edificações ao ifrs – campus ibirubá, em regime de dedicação exclusiva de mão de obra",
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/pregao-no-461-2026-contratacao-de-empresa-para-a-realizacao-da-reforma-do-espaco-da-quadra-poliesportiva-campus-porto-alegre/": {
+  "titulo": "PREGÃO nº 461/2026 – Contratação de empresas para execução de serviços de reforma e adequação de espaços físicos dos campi Alvorada, Porto Alegre, Rolante e Viamão.",
+  "data": "08/12/2026",
+  "categorias": [
+   "Licitação",
+   "Pregão Eletrônico"
+  ],
+  "atualizacao": "12/12/2026 09:25",
+  "hash": "50643e08dc070550dda60ce06905def6c71f01daf9f548bf8eaf7bcdb1ad8a33",
+  "veredito": null,
+  "entra": false,
+  "motivo": "compra_sem_canoas",
+  "ids": [],
+  "objeto": "contratação de empresas para execução de serviços de reforma e adequação de espaços físicos dos campi alvorada, porto alegre, rolante e viamão.",
   "falhas": 0,
   "tentativas": 0
  },
