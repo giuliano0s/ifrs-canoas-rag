@@ -1970,58 +1970,6 @@
   "falhas": 0,
   "tentativas": 0
  },
- "https://ifrs.edu.br/editais/edital-proen-no-40-2025-registro-de-projetos-de-ensino-de-apoio-a-inclusao-2026/": {
-  "titulo": "EDITAL PROEN Nº 40/2025 – REGISTRO DE PROJETOS DE ENSINO DE APOIO À INCLUSÃO 2026",
-  "data": "12/12/2025",
-  "categorias": [
-   "Ensino"
-  ],
-  "atualizacao": "27/11/2026 15:57",
-  "hash": "bd7a99cf9b11e91e8d1820b7254a9023da6c473c20d54fa7dd652fa513524fbe",
-  "veredito": {
-   "categoria": "rede",
-   "publico": "estudantes_e_servidores",
-   "evidencia": "1.1 O presente edital visa registrar projetos de ensino propostos por servidores do IFRS, com vistas a apoiar ações de ensino que apresentem envolvimento com estudantes com necessidades educacionais específicas (NEEs), no âmbito do IFRS, por meio da concessão de Bolsas de Apoio à Inclusão.",
-   "motivo": "O edital se aplica ao IFRS como um todo e envolve servidores proponentes e estudantes atendidos, incluindo o Campus Canoas.",
-   "cobertura": 1.0
-  },
-  "entra": true,
-  "motivo": "rede",
-  "ids": [
-   "https://ifrs.edu.br/editais/edital-proen-no-40-2025-registro-de-projetos-de-ensino-de-apoio-a-inclusao-2026/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEN-N.-40-2025-retificado-completo-1.pdf#3",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/RETIFICACAO-EDITAL-PROEN-No40_2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#3",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#4",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#5",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#6",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#7",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#8",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#9",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#10",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#11",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-I-MODELO-DE-EDITAL-PARA-SELECAO-DE-BOLSISTAS-DE-APOIO-A-INCLUSAO-CAMPUS-Retificado-em-20-03-2026.docx#12",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/ANEXO-II-RELATORIO-FINAL-DO-BOLSISTA.docx#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-ATE-19-01-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-20-01-2026-A-30-01-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-30-01-2026-ATE-19-02-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-20-02-2026-ATE-09-03-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-10-03-2026-ATE-1o-04-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-02-04-2026-ATE-15-04-2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-16.04.2026-ATE-02.06.2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-03.06.2026-A-17.07.2026.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/DIVULGACAO-DOS-PROJETOS-APROVADOS-DE-18_07_2026-A-23_09_2026.pdf#0"
-  ],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
  "https://ifrs.edu.br/editais/edital-proen-no23-2026-fomento-a-projetos-de-ensino-2027/": {
   "titulo": "EDITAL PROEN Nº23/2026 – FOMENTO A PROJETOS DE ENSINO 2027",
   "data": "14/09/2026",
