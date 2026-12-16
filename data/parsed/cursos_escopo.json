@@ -368,9 +368,11 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "a9b8d0926d8c95db",
-   "cursos": [],
-   "estrutura": "generico",
+   "chave": "9bb54bb59cf11c86",
+   "cursos": [
+    "gpi"
+   ],
+   "estrutura": "varios_sem_secoes",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -1741,7 +1743,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "b33b8b0dce34091c",
+   "chave": "e6c6e5281e07c503",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -1768,7 +1770,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/categorias/pesquisa/": {
-   "chave": "daabb649138e70af",
+   "chave": "bb841a7791d94ac3",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -1876,7 +1878,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/edital-no-49-2026-gab-can-processo-seletivo-para-o-curso-de-pos-graduacao-lato-sensu-em-gestao-de-projetos-e-inovacao/": {
-   "chave": "d00a55a1faa033d9",
+   "chave": "f7dc16814ceb6a65",
    "cursos": [
     "gpi"
    ],
@@ -9104,7 +9106,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/bacharelado-em-engenharia-eletronica/": {
-   "chave": "99676389b3a54eeb",
+   "chave": "7d13ef02b3aebc33",
    "cursos": [
     "eng-eletronica"
    ],
@@ -9131,7 +9133,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "3da46ad0734fd608",
+   "chave": "6ffdbacb7a665b45",
    "cursos": [
     "tec-admin"
    ],
@@ -9140,7 +9142,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-comercio/": {
-   "chave": "c31b17a6a03fed4d",
+   "chave": "901dca99f70defcc",
    "cursos": [
     "tec-comercio"
    ],
@@ -9149,7 +9151,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas-2/": {
-   "chave": "c2bfe24bcbf31846",
+   "chave": "e95acaf214d49eef",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9158,7 +9160,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "bed9d583ee4a7397",
+   "chave": "6f7bc73f499035dc",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9167,7 +9169,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "dd13ca8f5b9db187",
+   "chave": "8b28f833d668aa21",
    "cursos": [
     "tec-eletronica"
    ],

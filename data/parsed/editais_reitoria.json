@@ -380,6 +380,46 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/edital-conjunto-proppi-proen-proex-no-01-2026-de-fomento-a-projetos-indissociaveis-de-pesquisa-ensino-e-extensao-para-a-promocao-da-equidade-de-genero-no-ifrs/": {
+  "titulo": "EDITAL CONJUNTO PROPPI/PROEN/PROEX Nº 01/2026 – DE FOMENTO A PROJETOS INDISSOCIÁVEIS DE PESQUISA, ENSINO E EXTENSÃO PARA A PROMOÇÃO DA EQUIDADE DE GÊNERO NO IFRS",
+  "data": "15/12/2026",
+  "categorias": [
+   "Ensino",
+   "Extensão",
+   "Pesquisa"
+  ],
+  "atualizacao": "15/12/2026 16:20",
+  "hash": "4c796ebbb5a12d26ee491a3f91b5c2a010ccfc4a6c00b7c96f092f7588ba522d",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes_e_servidores",
+   "evidencia": "A distribuição das 19 bolsas terá como prioridade contemplar um projeto por campus, buscando a participação de todos",
+   "motivo": "O edital é institucional e prevê participação de todos os campi, incluindo Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-conjunto-proppi-proen-proex-no-01-2026-de-fomento-a-projetos-indissociaveis-de-pesquisa-ensino-e-extensao-para-a-promocao-da-equidade-de-genero-no-ifrs/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#4",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#5",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#6",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#7",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#8",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-CONJUNTO-No-1-PROPPI_PROEN_PROEX.pdf#9",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-Ipdf.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-Ipdf.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-Ipdf.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-II.pdf#0"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-consup-no-1-2026-inscricoes-para-representantes-da-sociedade-civil-no-conselho-superior-do-ifrs/": {
   "titulo": "Edital CONSUP Nº 1/2026 – Inscrições para representantes da Sociedade Civil no Conselho Superior do IFRS.",
   "data": "14/09/2026",
