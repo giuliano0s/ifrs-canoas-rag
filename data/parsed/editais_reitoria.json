@@ -2010,6 +2010,63 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/edital-proen-no-37-2026-de-apoio-aos-estudantes-para-a-participacao-em-eventos-de-formacao-estudantil-2027/": {
+  "titulo": "EDITAL PROEN Nº 37/2026 DE APOIO AOS ESTUDANTES PARA A PARTICIPAÇÃO EM EVENTOS  DE FORMAÇÃO ESTUDANTIL – 2027",
+  "data": "16/12/2026",
+  "categorias": [
+   "Ensino"
+  ],
+  "atualizacao": "16/12/2026 12:30",
+  "hash": "82f576f2c2e5c21757f7a934865d77c5f8d4af36ccb627d17bc51c2f1ecbf24f",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes",
+   "evidencia": "incentivar e apoiar a participação de estudantes dos cursos técnicos e superiores de graduação do IFRS, regularmente matriculados",
+   "motivo": "O edital apoia estudantes regularmente matriculados em cursos do IFRS, sem restringir a participação a um campus específico.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proen-no-37-2026-de-apoio-aos-estudantes-para-a-participacao-em-eventos-de-formacao-estudantil-2027/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-37.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-37.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-37.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-I-AUTORIZACAO-DOS-PAIS-OU-RESPONSAVEIS-Formacao-Estudantil.docx#0"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proen-no-38-2026-de-apoio-aos-estudantes-para-apresentacao-de-trabalhos-em-eventos-academicos-2027/": {
+  "titulo": "EDITAL PROEN Nº 38/2026  DE APOIO AOS ESTUDANTES PARA APRESENTAÇÃO DE TRABALHOS EM  EVENTOS ACADÊMICOS – 2027",
+  "data": "16/12/2026",
+  "categorias": [
+   "Ensino"
+  ],
+  "atualizacao": "16/12/2026 12:31",
+  "hash": "002622594461bce63d58af9d51fd19e90e75ab9268fb426843c13d950dda9132",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes",
+   "evidencia": "O presente edital visa incentivar e apoiar a participação de estudantes dos cursos técnicos e superiores de graduação do IFRS, regularmente matriculados",
+   "motivo": "O edital apoia estudantes regularmente matriculados no IFRS, sem restringir a participação a um campus específico.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proen-no-38-2026-de-apoio-aos-estudantes-para-apresentacao-de-trabalhos-em-eventos-academicos-2027/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-38.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-38.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-38.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-38.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-I-AUTORIZACAO-DOS-PAIS-OU-RESPONSAVEIS-PARA-MENORES-DE-18-ANOS-.docx#0"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-proen-no23-2026-fomento-a-projetos-de-ensino-2027/": {
   "titulo": "EDITAL PROEN Nº23/2026 – FOMENTO A PROJETOS DE ENSINO 2027",
   "data": "14/09/2026",
