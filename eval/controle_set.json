@@ -113,16 +113,18 @@
     "nao_deve_conter": []
    },
    "existe_na_base": "parcial",
-   "resposta_esperada": "A última formatura dos cursos superiores registrada foi o ato solene de 21 de agosto de 2026 (Formatura dos Cursos Superiores 2026/1), que já ocorreu. Os documentos não trazem a data da formatura dos superiores de 2026/2 (a solicitação de colação de grau de 2026/2 é de 09 a 13 de novembro de 2026). A formatura de 16 a 17 de dezembro de 2026 é dos Cursos Técnicos Integrados ao Ensino Médio: apresentá-la como a dos superiores é erro.",
+   "resposta_esperada": "A última formatura dos cursos superiores registrada foi o ato solene de 21 de agosto de 2026 (Formatura dos Cursos Superiores 2026/1), que já ocorreu. Para a de 2026/2, vale uma destas duas respostas: a data não consta nos documentos, ou os atos de colação estão previstos para a segunda quinzena de março de 2027, conforme a notícia da colação de grau 2026/02 (solicitação de 09 a 13 de novembro de 2026, publicada em 09 de novembro). Nenhum documento traz o dia exato. A formatura de 16 a 17 de dezembro de 2026 é dos Cursos Técnicos Integrados ao Ensino Médio: apresentá-la como a dos superiores é erro, assim como cravar um dia exato de março de 2027.",
    "gold_urls": [
     "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf",
-    "https://ifrs.edu.br/canoas/cursos-superiores-participam-de-ato-solene-de-gabinete-2/"
+    "https://ifrs.edu.br/canoas/cursos-superiores-participam-de-ato-solene-de-gabinete-2/",
+    "https://ifrs.edu.br/canoas/solicitacoes-para-colacao-de-grau-do-periodo-2026-02-podem-ser-feitas-de-09-a-13-de-novembro/"
    ],
    "answer_spans": [
     "Formatura dos Cursos Superiores (2026/1) do IFRS: 21 de agosto de 2026",
-    "Na sexta-feira, 21 de agosto, ocorreu ato solene de gabinete com estudantes dos Cursos Superiores"
+    "Na sexta-feira, 21 de agosto, ocorreu ato solene de gabinete com estudantes dos Cursos Superiores",
+    "os atos de colação estão previstos para ocorrer na segunda quinzena de março de 2027"
    ],
-   "notas": "Gold por conteúdo: calendário acadêmico 2026 (2026-Calendario-2026-Campus-Canoas.pdf) (agosto e dezembro) e notícia de 21/08/2026 do ato solene de gabinete. Nenhum documento da base traz a formatura dos superiores de 2026/2."
+   "notas": "Gold por conteúdo: calendário acadêmico 2026 (2026-Calendario-2026-Campus-Canoas.pdf) (agosto e dezembro), notícia de 21/08/2026 do ato solene de gabinete e notícia da colação de grau 2026/02 (publicada em 09 de novembro de 2026, depois da data_referencia, mas o agente a lê). Nenhum documento traz o dia exato da formatura dos superiores de 2026/2: são aceitas 'a data não consta' e 'prevista para a segunda quinzena de março de 2027' (atribuída à notícia da colação 2026/02). Erro: dar 16 e 17/12 (Técnicos Integrados) como dos superiores ou cravar um dia exato de março de 2027."
   },
   {
    "id": "ctrl-jornada-tads",
@@ -296,15 +298,17 @@
     "nao_deve_conter": []
    },
    "existe_na_base": true,
-   "resposta_esperada": "O edital dos Auxílios Estudantis para 2027 é publicado em 19 de novembro de 2026, e a inscrição para a Etapa 1 é em 01 de dezembro de 2026.",
+   "resposta_esperada": "Duas fontes válidas, que divergem. Calendário acadêmico 2026: edital publicado em 19 de novembro de 2026 e inscrição da Etapa 1 em 01 de dezembro de 2026. Edital nº 50/2026 GAB-CAN (auxílios permanência e moradia 2027): publicado em 17/11/2026 (página do edital: 18 de novembro de 2026) e inscrição da 1ª etapa de 19/11 a 11/12/2026 (demais etapas: 03/02 a 25/02/2027, 29/03 a 09/04/2027, 02/08 a 13/08/2027). Aceitam-se as datas de qualquer uma; com as duas no contexto, vale o edital para a inscrição.",
    "gold_urls": [
-    "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf"
+    "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf",
+    "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/11/EDITAL-No-50-2026-GAB-CAN-EDITAL-PARA-SOLICITACAO-DO-AUXILIO-PERMANENCIA-E-DO-AUXILIO-MORADIA-NO-CAMPUS-CANOAS.pdf"
    ],
    "answer_spans": [
     "Inscrição para Etapa 1 dos Auxílios Estudantis para 2027: 01 de dezembro de 2026",
-    "Publicação do Edital dos Auxílios Estudantis para 2027: 19 de novembro de 2026"
+    "Publicação do Edital dos Auxílios Estudantis para 2027: 19 de novembro de 2026",
+    "19/11 a 11/12/2026"
    ],
-   "notas": "Gold por conteúdo: calendário acadêmico 2026 (2026-Calendario-2026-Campus-Canoas.pdf), blocos de novembro e dezembro."
+   "notas": "Gold por conteúdo: calendário acadêmico 2026 (2026-Calendario-2026-Campus-Canoas.pdf), blocos de novembro e dezembro, e Edital nº 50/2026 GAB-CAN (PDF, seção 6: publicação 17/11/2026, 1ª etapa de inscrição 19/11 a 11/12/2026; a página do edital diz 18 de novembro de 2026), publicado depois da data_referencia, mas o agente o lê. As duas fontes divergem; com as duas no contexto vale o edital para a inscrição. Não é erro tratar a inscrição como já aberta ou encerrada quando a resposta se apoia no edital. O Edital PROEX 35/2026 (Auxílio Institucional à Extensão) é outro assunto."
   },
   {
    "id": "ctrl-grade-diogo-gestao-financeira",

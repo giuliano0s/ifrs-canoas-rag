@@ -35,6 +35,14 @@ def testar_leitura_de_datas():
         {(5, 1, 2026), (7, 1, 2026)}, {(2, 8, 2027), (13, 8, 2027)}]
     assert datas("1º de maio, 30/04/26 e 45/13/2026", expandir=False) == {(1, 5, None), (30, 4, 2026)}
 
+    # faixa que vira o ano: o ano escrito e o do fim, e o comeco e do ano anterior
+    assert datas("de 15/12 a 03/03/2027", expandir=False) >= {(15, 12, 2026), (3, 3, 2027)}
+    assert trechos_de_data("de 20 de dezembro a 05 de janeiro de 2027")[0][2] == {(20, 12, 2026), (5, 1, 2027)}
+    viradas = datas("de 20/12 a 05/01/2027", expandir=True)
+    assert {(20, 12, 2026), (31, 12, 2026), (1, 1, 2027), (5, 1, 2027)} <= viradas and (20, 12, 2027) not in viradas
+
+    assert datas("terminam em 18 e 11 de dezembro de 2026", expandir=False) >= {(18, 12, 2026), (11, 12, 2026)}
+
     # lista de dias do mesmo mes
     assert datas("Período: 13, 14 e 15 de julho", expandir=True) == {(13, 7, None), (14, 7, None), (15, 7, None)}
     assert datas("dias 3, 10, 17 e 24 de outubro de 2026", expandir=False) == {(3, 10, 2026), (10, 10, 2026), (17, 10, 2026),

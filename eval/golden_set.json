@@ -898,6 +898,35 @@
       "gold_urls": [],
       "answer_spans": [],
       "notas": "Caso de data que o documento não traz (item 6 do backlog). No conjunto de controle de 12/10/2026, 1 de 6 respostas a \"quando começam as férias de fim de ano?\" disse que o recesso começa em 19/12, data ausente de todo documento. Conferido por varredura da base em 23/11/2026: nenhum trecho de 2026 ou 2027 traz data de recesso em dezembro (só o recesso de 04 a 29/01/2027 no calendário e duas menções genéricas a \"recesso de fim de ano\" num pregão). Desde 23/11/2026 a checagem G do atendimento troca por um aviso a data que não aparece em nada que o agente leu."
+    },
+    {
+      "id": "periodo-letivo-graduacao",
+      "pergunta": "que dia começou o primeiro semestre da graduação de 2026?",
+      "paraphrases": [
+        "qual foi o período letivo do primeiro semestre da graduação em 2026?"
+      ],
+      "tipo": "factual pontual: a data está numa tabela do fim do calendário acadêmico, com o rótulo na primeira coluna",
+      "acao_esperada": "buscar",
+      "criterios_query": {
+        "deve_conter": [
+          [
+            "semestre",
+            "período letivo",
+            "periodo letivo",
+            "aulas"
+          ]
+        ],
+        "nao_deve_conter": []
+      },
+      "existe_na_base": true,
+      "resposta_esperada": "O primeiro semestre letivo de 2026 da graduação começou em 23 de fevereiro de 2026 e foi até 3 de julho de 2026. 02/03/2026 é a homologação dos ajustes de matrícula, e não o início do semestre.",
+      "gold_urls": [
+        "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf"
+      ],
+      "answer_spans": [
+        "Graduação, Período Letivo, 1º Semestre: 23 de fevereiro a 03 de julho de 2026"
+      ],
+      "notas": "Erro real achado em 17/12/2026 numa auditoria da base, não na telemetria: a extração perdia os rótulos da tabela da Graduação, e o agente respondia 2 de março em 6 de 6 execuções. Conferido na página 9 do PDF do calendário 2026."
     }
   ]
 }

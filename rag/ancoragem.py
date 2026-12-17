@@ -38,9 +38,15 @@ def _ano(texto):
 
 
 def _faixa(inicio, fim, ano, expandir):
-    """Datas de uma faixa (dia, mês) a (dia, mês): só as pontas, ou dia a dia atravessando o mês e o ano."""
+    """Datas de uma faixa (dia, mês) a (dia, mês): só as pontas, ou dia a dia atravessando o mês e o ano.
+
+    O ano escrito é o do fim: na faixa que vira o ano ("15/12 a 03/03/2027") o começo é do ano anterior. Dois dias
+    do mesmo mês fora de ordem ("18 e 11 de dezembro") não viram o ano.
+    """
+    ano_do_inicio = ano - 1 if ano and inicio[1] > fim[1] else ano
+    pontas = {(*inicio, ano_do_inicio), (*fim, ano)}
     if not expandir:
-        return {(*inicio, ano), (*fim, ano)}
+        return pontas
     # data impossível (31/02, ou 29/02 levado para um ano sem ele) deixa a faixa só com as pontas
     try:
         primeiro = date(ano or 2026, inicio[1], inicio[0])
@@ -48,11 +54,11 @@ def _faixa(inicio, fim, ano, expandir):
         if ultimo < primeiro:
             primeiro = primeiro.replace(year=primeiro.year - 1)
     except ValueError:
-        return {(*inicio, ano), (*fim, ano)}
+        return pontas
     if (ultimo - primeiro).days > FAIXA_MAXIMA_DIAS:
-        return {(*inicio, ano), (*fim, ano)}
+        return pontas
     dias = (primeiro + timedelta(days=passo) for passo in range((ultimo - primeiro).days + 1))
-    return {(dia.day, dia.month, ano) for dia in dias}
+    return {(dia.day, dia.month, dia.year if ano else None) for dia in dias}
 
 
 def _datas_do_achado(forma, achado, expandir):

@@ -3,6 +3,8 @@
 Uso, a partir da raiz: python -m tests.test_telemetria
 """
 import json
+import os
+import tempfile
 from datetime import datetime
 from types import SimpleNamespace
 from unittest import mock
@@ -134,7 +136,45 @@ def testar_harvest():
     print("ok: leitura do harvest")
 
 
+def _turno_do_langfuse(pergunta, momento, chunk):
+    return {"input": pergunta, "resposta": "r", "ts": momento,
+            "buscas": [{"query": "q", "contexto_ids": [chunk], "hits": [{"id": chunk, "url": "https://ifrs.edu.br/a"}]}]}
+
+
+def testar_acervo_do_harvest():
+    # o turno que o Langfuse deixou de devolver continua no arquivo, o ja guardado nao e relido e o novo entra
+    antigo = ("t1", _turno_do_langfuse("antiga", "2026-11-06T17:00:00", "a#0"))
+    meio = ("t2", _turno_do_langfuse("do meio", "2026-11-20T10:00:00", "a#1"))
+    recente = ("t3", _turno_do_langfuse("recente", "2026-12-08T00:39:00", "a#2"))
+    with tempfile.TemporaryDirectory() as pasta:
+        saida = os.path.join(pasta, "runs", "coleta_producao.jsonl")
+
+        def rodar(turnos, versao_da_base):
+            textos = mock.Mock(side_effect=lambda ids: {cid: f"{cid} {versao_da_base}" for cid in ids})
+            with mock.patch.object(harvest_producao, "SAIDA", saida), \
+                    mock.patch.object(harvest_producao, "_traces_langfuse", return_value=turnos), \
+                    mock.patch.object(harvest_producao, "_hydrata_textos", textos):
+                contagem = harvest_producao.harvest()
+            registros = [json.loads(linha) for linha in open(saida, encoding="utf-8")]
+            return contagem, registros, textos.call_args.args[0]
+
+        contagem, registros, _ = rodar([meio, antigo], "v1")
+        assert contagem == (2, 2) and [registro["case_id"] for registro in registros] == ["prod-t2", "prod-t1"]
+
+        contagem, registros, ids_lidos = rodar([recente, meio], "v2")
+        assert contagem == (1, 3) and ids_lidos == ["a#2"]
+        assert [registro["case_id"] for registro in registros] == ["prod-t3", "prod-t2", "prod-t1"]
+        assert [registro["buscas"][0]["chunks_textos"] for registro in registros] == [["a#2 v2"], ["a#1 v1"], ["a#0 v1"]]
+
+        # sem turno novo no Langfuse, o acervo fica como estava
+        contagem, iguais, _ = rodar([], "v3")
+        assert contagem == (0, 3) and iguais == registros
+        assert os.listdir(os.path.dirname(saida)) == ["coleta_producao.jsonl"]
+    print("ok: acervo do harvest")
+
+
 if __name__ == "__main__":
     testar_registro()
     testar_erro_e_falhas()
     testar_harvest()
+    testar_acervo_do_harvest()

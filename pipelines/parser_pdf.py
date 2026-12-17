@@ -7,6 +7,7 @@ import json
 import re
 import time
 import unicodedata
+from typing import NamedTuple
 
 import fitz
 
@@ -17,6 +18,7 @@ from pipelines.dates import extract_date_from_text, get_published_at
 from pipelines.listas_nomes import aviso_lista, destino
 from pipelines.urls import to_drive_view_url
 from rag import llm
+from rag.agenda import MESES, periodo
 
 
 def is_schedule_pdf(title, text=""):
@@ -56,10 +58,99 @@ _MESES = ("JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO",
 # cabecalho de mes da grade ("JANEIRO | 2026"): o bloco inteiro e so o mes e o ano; um bloco de
 # observacoes que comeca pelo nome do mes ("Janeiro a março: matrículas...") nao e cabecalho
 _CABECALHO_MES = re.compile(r"(?i)^(" + "|".join(_MESES) + r")\s*\|?\s*(20\d{2})$")
-# marcas invisiveis de direcao de texto que alguns PDFs gravam em volta de cada palavra
-_MARCAS_DIRECAO = dict.fromkeys(map(ord, "‎‏‪‫‬‭‮⁦⁧⁨⁩"))
+# marcas invisiveis de direcao de texto e espaco de largura zero que alguns PDFs gravam em volta de cada palavra
+_MARCAS_DIRECAO = dict.fromkeys(map(ord, "‎‏‪‫‬‭‮⁦⁧⁨⁩​"))
 
-def _linhas_da_pagina_com_grade(page):
+class LinhaDeTabela(NamedTuple):
+    """Uma celula das tabelas do fim do calendario, com o rotulo dela.
+
+    Attributes:
+        rotulo: nivel, linha e coluna ("Graduação, Matrícula Online, 1º Semestre"), ou o nome do feriado.
+        valor: texto da celula, como o PDF o escreve ("12 a 14/01/2026", "não haverá").
+    """
+    rotulo: str
+    valor: str
+
+# primeira celula que identifica as tabelas do fim: a de cada nivel de ensino e a de feriados
+_TABELA_DE_NIVEL = re.compile(r"(?i)n[ií]vel")
+_TABELA_DE_FERIADOS = re.compile(r"(?i)feriados\b.*")
+
+def _tabelas_do_fim(page):
+    """Acha numa pagina do calendario as tabelas de periodo letivo por nivel e a de feriados.
+
+    Args:
+        page: pagina do PyMuPDF.
+
+    Returns:
+        Lista de (retangulo da tabela, linhas), cada linha uma LinhaDeTabela. A tabela que nao tem o formato
+        esperado (_linhas_da_tabela) fica de fora, e o texto dela segue com o da pagina para o LLM.
+    """
+    def texto_da(celula):
+        return " ".join(page.get_text("text", clip=celula).translate(_MARCAS_DIRECAO).split()) if celula else None
+
+    achadas = []
+    for tabela in page.find_tables().tables:
+        primeira = texto_da(tabela.rows[0].cells[0]) or ""
+        if _TABELA_DE_NIVEL.fullmatch(primeira) or _TABELA_DE_FERIADOS.fullmatch(primeira):
+            linhas = _linhas_da_tabela([[texto_da(celula) for celula in linha.cells] for linha in tabela.rows])
+            if linhas:
+                achadas.append((fitz.Rect(tabela.bbox), linhas))
+            else:
+                print(f"  [CALENDARIO] tabela fora do formato esperado na pagina {page.number + 1}, segue como texto: {primeira[:60]}")
+    return achadas
+
+def _linhas_da_tabela(celulas):
+    """Le as celulas de uma tabela do fim do calendario.
+
+    Na de feriados, cada linha e (data, nome), depois do titulo e do cabecalho, que nao tem data. Na de nivel, a
+    linha "Nivel" da o nome dele (e abre outra tabela quando aparece no meio), a linha sem rotulo da o nome das
+    colunas que valem dali em diante, e o valor mesclado vale para todas, entao sai sem coluna.
+
+    Args:
+        celulas: texto de cada celula, por linha; None e a celula coberta pela vizinha mesclada.
+
+    Returns:
+        Lista de LinhaDeTabela, uma por celula com valor; None quando a tabela tem data onde so cabe rotulo ou nome
+        de coluna, ou a data do feriado fora da primeira de duas colunas.
+    """
+    if _TABELA_DE_FERIADOS.fullmatch(celulas[0][0]):
+        com_data = [linha for linha in celulas if linha[-1] and any(_DATA_BARRA.search(celula or "") for celula in linha)]
+        if any(len(linha) != 2 or not _DATA_BARRA.search(linha[0] or "") for linha in com_data):
+            return None
+        return [LinhaDeTabela(f"{nome} (feriado ou dia não letivo do campus)", data) for data, nome in com_data]
+    nivel, colunas, linhas = None, None, []
+    for rotulo, *valores in celulas:
+        if any(_DATA_BARRA.search(nome or "") for nome in ([rotulo] if rotulo else valores)):
+            return None
+        if _TABELA_DE_NIVEL.fullmatch(rotulo or ""):
+            nivel, colunas = valores[0], None
+            continue
+        if not rotulo:
+            colunas = valores
+            continue
+        for posicao, valor in enumerate(valores):
+            coluna = colunas[posicao] if colunas and None not in valores else None
+            if valor:
+                linhas.append(LinhaDeTabela(", ".join(parte for parte in (nivel, rotulo, coluna) if parte), valor))
+    return linhas
+
+def tabelas_do_calendario(doc):
+    """Le as tabelas do fim do calendario, com o rotulo e a data de cada celula juntos.
+
+    Args:
+        doc: documento do PyMuPDF.
+
+    Returns:
+        Lista de LinhaDeTabela na ordem do documento; vazia quando ele nao tem essas tabelas.
+    """
+    return [linha for page in doc for _, linhas in _tabelas_do_fim(page) for linha in linhas]
+
+def _fora_das_tabelas(itens, tabelas):
+    # palavras ou blocos (x0, y0, x1, y1, ...) com o centro fora de toda tabela do fim
+    return [item for item in itens
+            if not any(retangulo.contains(fitz.Point((item[0] + item[2]) / 2, (item[1] + item[3]) / 2)) for retangulo, _ in tabelas)]
+
+def _linhas_da_pagina_com_grade(page, tabelas=()):
     """Le uma pagina de calendario com grade de dias pelas coordenadas de cada palavra.
 
     Alguns PDFs gravam o texto palavra por palavra, e o dia que abre um evento cai noutro bloco
@@ -69,13 +160,14 @@ def _linhas_da_pagina_com_grade(page):
 
     Args:
         page: pagina do PyMuPDF.
+        tabelas: tabelas do fim que a pagina traz (_tabelas_do_fim); o texto delas fica de fora.
 
     Returns:
         Lista de (cabecalho do mes ou None, texto da observacao) na ordem de leitura, ou None se a
         pagina nao tem grade de dias (tabelas do fim, paginas de resolucao).
     """
     palavras = [(x0, y0, x1, y1, w.translate(_MARCAS_DIRECAO).strip())
-                for x0, y0, x1, y1, w, *_ in page.get_text("words")]
+                for x0, y0, x1, y1, w, *_ in _fora_das_tabelas(page.get_text("words"), tabelas)]
     palavras = [p for p in palavras if p[4]]
     sabados = [p for p in palavras if p[4].lower() in ("sáb", "sab")]
     if not sabados:
@@ -108,12 +200,14 @@ def _linhas_da_pagina_com_grade(page):
 def extract_calendar_text(doc):
     # le cada pagina por posicao e prefixa CADA linha de observacao com o mes/ano da secao corrente,
     # corrigindo a ordem embaralhada do PDF; descarta a grade de dias. pagina com grade e lida pelas
-    # palavras (_linhas_da_pagina_com_grade); a sem grade, pelos blocos de texto
+    # palavras (_linhas_da_pagina_com_grade); a sem grade, pelos blocos de texto. as tabelas do fim ficam de fora:
+    # sao lidas celula a celula (tabelas_do_calendario)
     dias_semana = {"dom", "seg", "ter", "qua", "qui", "sex", "sáb", "sab"}
     saida = []
     secao_atual = None
     for page in doc:
-        por_palavra = _linhas_da_pagina_com_grade(page)
+        tabelas = _tabelas_do_fim(page)
+        por_palavra = _linhas_da_pagina_com_grade(page, tabelas)
         if por_palavra is not None:
             for cabecalho, texto in por_palavra:
                 if cabecalho:
@@ -121,7 +215,7 @@ def extract_calendar_text(doc):
                 if texto:
                     saida.append(f"({secao_atual}) {texto}" if secao_atual else texto)
             continue
-        blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1]), round(b[0])))
+        blocks = sorted(_fora_das_tabelas(page.get_text("blocks"), tabelas), key=lambda b: (round(b[1]), round(b[0])))
         for b in blocks:
             bloco = b[4].translate(_MARCAS_DIRECAO).strip()
             if not bloco:
@@ -140,9 +234,19 @@ def extract_calendar_text(doc):
 
 _NUM_MES = {m.lower(): i + 1 for i, m in enumerate(_MESES)}
 _DIAS_DO_EVENTO = re.compile(r"^(\d{1,2}(?:\s*(?:a|e|,)\s*\d{1,2})*)\s*[-–:]")
-_FAIXA_BARRA = re.compile(r"\b(\d{1,2})\s*a\s*(\d{1,2})/(\d{1,2})\b")
+# o numero que abre a faixa nao pode ser o mes de uma data: "23/03 a 05/04" nao e "03 a 05/04"
+_FAIXA_BARRA = re.compile(r"(?<![\d/])(\d{1,2})\s*a\s*(\d{1,2})/(\d{1,2})\b")
+# dia que o PDF grava em dois pedacos no comeco do evento: "1 9 a 21 - Semana..."
+_DIA_PARTIDO = re.compile(r"^(\d) (\d)(?=\s*(?:a|e|,)\s*\d|\s*[-–:])")
 _DATA_BARRA = re.compile(r"\b(\d{1,2})/(\d{1,2})(?:/(20\d{2}))?\b")
 _DIAS_DE_MES = re.compile(r"\b(\d{1,2}(?:\s*(?:a|e|,)\s*\d{1,2})*)\s+de\s+(" + "|".join(_NUM_MES) + r")\b")
+# data com o ano junto do mes ("08 de setembro de 2028", "outubro de 2026"); "Lei 14.986/2024" nao e data
+_DATA_DE_MES_E_ANO = re.compile(r"(?:\b(\d{1,2}(?:\s*(?:a|e|,)\s*\d{1,2})*)\s+de\s+)?\b("
+                                + "|".join(_NUM_MES) + r")\s+de\s+(20\d{2})\b")
+_DATA_COM_ANO = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d{2})\b")
+_SECAO_COM_ANO = re.compile(r"\((\w+)\s+(20\d{2})\)\s*(.*)$")
+# primeira linha da saida do estruturador
+_ANO_DO_CALENDARIO = re.compile(r"(?i)\s*ano do calend[aá]rio:\s*(20\d{2})")
 
 def _valida(dia, mes):
     return {(int(dia), int(mes))} if 1 <= int(dia) <= 31 and 1 <= int(mes) <= 12 else set()
@@ -163,7 +267,7 @@ def _datas_do_cru(cru, ano=None):
         for dia, mes, ano_data in _DATA_BARRA.findall(corpo):
             if not (ano and ano_data and int(ano_data) < ano):
                 datas |= _valida(dia, mes)
-        evento = _DIAS_DO_EVENTO.match(corpo)
+        evento = _DIAS_DO_EVENTO.match(_DIA_PARTIDO.sub(r"\1\2", corpo))
         if evento and mes_secao:
             for dia in re.findall(r"\d{1,2}", evento.group(1)):
                 datas |= _valida(dia, mes_secao)
@@ -184,50 +288,214 @@ def _datas_estruturadas(texto, ano=None):
             datas |= _valida(dia, mes)
     return datas
 
+def _datas_com_ano(texto):
+    # (dia, mes, ano) de cada data da saida com o ano escrito; dia None quando a data e so mes e ano
+    datas = set()
+    for linha in texto.lower().split("\n"):
+        for dias, mes, ano in _DATA_DE_MES_E_ANO.findall(linha):
+            if not dias:
+                datas.add((None, _NUM_MES[mes], int(ano)))
+            for dia in re.findall(r"\d{1,2}", dias):
+                if _valida(dia, _NUM_MES[mes]):
+                    datas.add((int(dia), _NUM_MES[mes], int(ano)))
+        for dia, mes, ano in _DATA_COM_ANO.findall(linha):
+            if _valida(dia, mes):
+                datas.add((int(dia), int(mes), int(ano)))
+    return datas
+
+def _anos_do_cru(cru):
+    # {(dia, mes): anos} do texto posicional, pelo ano da secao do evento ou pelo ano escrito na data
+    anos = {}
+    for linha in cru.split("\n"):
+        secao = _SECAO_COM_ANO.match(linha)
+        corpo = secao.group(3) if secao else linha
+        for dia, mes, ano in _DATA_COM_ANO.findall(corpo):
+            for data in _valida(dia, mes):
+                anos.setdefault(data, set()).add(int(ano))
+        evento = _DIAS_DO_EVENTO.match(_DIA_PARTIDO.sub(r"\1\2", corpo))
+        mes_secao = _NUM_MES.get(secao.group(1).lower()) if secao else None
+        if evento and mes_secao:
+            for dia in re.findall(r"\d{1,2}", evento.group(1)):
+                for data in _valida(dia, mes_secao):
+                    anos.setdefault(data, set()).add(int(secao.group(2)))
+    return anos
+
+class ConferenciaCalendario(NamedTuple):
+    """Divergencias do calendario estruturado em relacao ao texto do PDF.
+
+    Attributes:
+        omitidas: (dia, mes) do PDF ausentes da saida.
+        inventadas: (dia, mes) da saida que o PDF nao traz.
+        ano_fora: (dia ou None, mes, ano) da saida com ano diferente do ano do calendario e do seguinte.
+        ano_divergente: (dia, mes, ano) da saida, dentro dos dois anos, cujo dia e mes o PDF traz so com
+            outro ano.
+        ano_no_pdf: {(dia, mes, ano) de ano errado: anos do calendario e do seguinte com que o PDF traz o
+            mesmo dia e mes}, a correcao que a releitura recebe; vazio quando o PDF nao traz nenhum.
+    """
+    omitidas: list
+    inventadas: list
+    ano_fora: list
+    ano_divergente: list
+    ano_no_pdf: dict
+
+# campos da conferencia que contam como divergencia (o calendar_check guarda a contagem de cada um)
+CAMPOS_DE_DIVERGENCIA = ("omitidas", "inventadas", "ano_fora", "ano_divergente")
+
+def calendario_divergente(conferencia):
+    """Diz se a conferencia de um calendario (o calendar_check do parse_pdf) achou alguma divergencia.
+
+    Args:
+        conferencia: dict com a contagem de cada campo de CAMPOS_DE_DIVERGENCIA, ou None.
+
+    Returns:
+        True se algum campo tem contagem maior que zero.
+    """
+    return any((conferencia or {}).get(campo) for campo in CAMPOS_DE_DIVERGENCIA)
+
 def confere_calendario(cru, estruturado):
     """Confere as datas do calendario estruturado contra o texto extraido do PDF.
 
     Args:
         cru: saida do extract_calendar_text.
-        estruturado: saida do LLM, um evento por linha.
+        estruturado: saida do LLM, um evento por linha, apos "Ano do calendario: AAAA".
 
     Returns:
-        Par (omitidas, inventadas) de listas de (dia, mes): datas do PDF ausentes da saida e
-        datas da saida que o PDF nao traz.
+        ConferenciaCalendario com as datas omitidas e inventadas (dia e mes), as datas com ano errado (fora
+        do ano do calendario e do seguinte, ou, dentro deles, diferente de todos os anos com que o PDF traz
+        o mesmo dia e mes) e, para cada data de ano errado, os anos do calendario com que o PDF a traz.
     """
-    cabecalho = re.match(r"(?i)\s*ano do calend[aá]rio:\s*(20\d{2})", estruturado or "")
+    cabecalho = _ANO_DO_CALENDARIO.match(estruturado or "")
     ano = int(cabecalho.group(1)) if cabecalho else None
     no_pdf, na_saida = _datas_do_cru(cru, ano), _datas_estruturadas(estruturado, ano)
     ordem = lambda data: (data[1], data[0])
-    return sorted(no_pdf - na_saida, key=ordem), sorted(na_saida - no_pdf, key=ordem)
 
-def _revisao_do_calendario(omitidas, inventadas):
+    # ano da data contra a janela do calendario e contra o ano que o PDF da ao mesmo dia e mes
+    com_ano = _datas_com_ano(estruturado or "") if ano else set()
+    anos_no_pdf = _anos_do_cru(cru)
+    na_janela = lambda data: data[2] in (ano, ano + 1)
+    ano_fora = [data for data in com_ano if not na_janela(data)]
+    ano_divergente = [data for data in com_ano if na_janela(data) and data[0] and data[:2] in anos_no_pdf
+                      and data[2] not in anos_no_pdf[data[:2]]]
+    ano_no_pdf = {data: sorted(outro for outro in anos_no_pdf.get(data[:2], ()) if outro in (ano, ano + 1))
+                  for data in ano_fora + ano_divergente if data[0]}
+    ordem_com_ano = lambda data: (data[2], data[1], data[0] or 0)
+    return ConferenciaCalendario(sorted(no_pdf - na_saida, key=ordem), sorted(na_saida - no_pdf, key=ordem),
+                                 sorted(ano_fora, key=ordem_com_ano), sorted(ano_divergente, key=ordem_com_ano),
+                                 ano_no_pdf)
+
+def _revisao_do_calendario(conferencia):
     # devolve ao modelo, na leitura seguinte, as datas que a conferencia apontou
     lista = lambda datas: ", ".join(f"{dia:02d}/{mes:02d}" for dia, mes in datas)
+    com_ano = lambda dia, mes, ano: f"{dia:02d}/{mes:02d}/{ano}" if dia else f"{mes:02d}/{ano}"
     partes = []
-    if omitidas:
-        partes.append(f"estas datas estao no documento e faltaram na leitura anterior; inclua o evento de cada uma: {lista(omitidas)}")
-    if inventadas:
-        partes.append(f"estas datas da leitura anterior NAO estao no documento; corrija pelo documento ou remova a linha: {lista(inventadas)}")
+    if conferencia.omitidas:
+        partes.append(f"estas datas estao no documento e faltaram na leitura anterior; inclua o evento de cada uma: {lista(conferencia.omitidas)}")
+    if conferencia.inventadas:
+        partes.append(f"estas datas da leitura anterior NAO estao no documento; corrija pelo documento ou remova a linha: {lista(conferencia.inventadas)}")
+
+    # data de ano errado: o ano que o PDF da ao mesmo dia e mes, ou a linha sai quando ele nao da nenhum
+    ano_errado = conferencia.ano_fora + conferencia.ano_divergente
+    trocar = [(data, conferencia.ano_no_pdf[data][0]) for data in ano_errado if len(conferencia.ano_no_pdf.get(data, ())) == 1]
+    remover = [data for data in ano_errado if data[0] and not conferencia.ano_no_pdf.get(data)]
+    conferir = [data for data in ano_errado if data not in dict(trocar) and data not in remover]
+    if trocar:
+        partes.append("estas datas da leitura anterior estao com o ano errado, e o documento traz o mesmo dia e mes no ano "
+                      "indicado depois da seta; escreva a data com esse ano: "
+                      + ", ".join(f"{com_ano(*data)} -> {com_ano(data[0], data[1], certo)}" for data, certo in trocar))
+    if remover:
+        partes.append("estas datas da leitura anterior tem ano fora do calendario ou diferente do documento, e o documento "
+                      "nao traz o mesmo dia e mes no ano do calendario nem no seguinte; remova a linha de cada uma, sem "
+                      f"trocar a data por 'data a definir': {', '.join(com_ano(*data) for data in remover)}")
+    if conferir:
+        partes.append("estas datas da leitura anterior tem o ano fora do calendario ou diferente do documento; corrija o ano "
+                      f"pelo documento ou remova a linha: {', '.join(com_ano(*data) for data in conferir)}")
     return "\n\n                Revisao da leitura anterior: " + "; ".join(partes) + "." if partes else ""
 
-def structure_calendar_text(text):
-    """Estrutura o calendario em um evento por linha, conferindo as datas contra o texto do PDF.
+def texto_com_tabelas(text, tabelas):
+    """Texto do calendario com as linhas das tabelas do fim, como o PDF as escreve, contra o qual a saida e conferida.
 
     Args:
         text: saida do extract_calendar_text.
+        tabelas: saida do tabelas_do_calendario.
 
     Returns:
-        Par (texto, conferencia): a melhor de ate 3 leituras (a primeira sem data omitida nem
-        inventada, ou a com menos divergencias) e o dict {"omitidas", "inventadas", "leituras"}.
-        Sem leitura valida, devolve o texto cru e conferencia None.
+        O texto seguido de uma linha "rotulo: valor" por celula.
+    """
+    return "\n".join([text, *(f"{linha.rotulo}: {linha.valor}" for linha in tabelas)])
+
+def _com_ano_certo(valor, anos_no_pdf, ano):
+    # valor da celula com o ano fora do calendario corrigido, ou None quando a linha deve sair. celula em que toda
+    # data e de outro ano foi herdada de outro calendario; numa faixa com so uma ponta fora, vale o ano que o PDF da ao
+    # mesmo dia e mes, quando e um so
+    datas = _DATA_COM_ANO.findall(valor)
+    fora = [data for data in datas if int(data[2]) not in (ano, ano + 1)]
+    if not fora:
+        return valor
+    if len(fora) == len(datas):
+        return None
+    for dia, mes, ano_errado in fora:
+        certos = [certo for certo in anos_no_pdf.get((int(dia), int(mes)), ()) if certo in (ano, ano + 1)]
+        if len(certos) != 1:
+            return None
+        valor = valor.replace(f"{dia}/{mes}/{ano_errado}", f"{dia}/{mes}/{certos[0]}")
+    return valor
+
+def _valor_por_extenso(valor):
+    # "12 a 14/01/2026" vira "12 a 14 de janeiro de 2026"; o que nao e so uma data ou um periodo fica como esta
+    lido = periodo(valor)
+    if not lido:
+        return valor
+    inicio, fim = lido
+    ate = f"{fim.day:02d} de {MESES[fim.month - 1]} de {fim.year}"
+    if inicio == fim:
+        return ate
+    mes_do_inicio = f" de {MESES[inicio.month - 1]}" if (inicio.month, inicio.year) != (fim.month, fim.year) else ""
+    ano_do_inicio = f" de {inicio.year}" if inicio.year != fim.year else ""
+    return f"{inicio.day:02d}{mes_do_inicio}{ano_do_inicio} a {ate}"
+
+def linhas_das_tabelas(text, tabelas, ano):
+    """Escreve as tabelas do fim do calendario como linhas de evento, sem passar pelo LLM.
+
+    Args:
+        text: saida do extract_calendar_text.
+        tabelas: saida do tabelas_do_calendario.
+        ano: ano do calendario.
+
+    Returns:
+        Lista de frases "Graduação, Matrícula Online, 1º Semestre: 12 a 14 de janeiro de 2026.", sem as linhas
+        herdadas de outro calendario e com o ano errado de uma ponta corrigido pelo proprio PDF.
+    """
+    anos_no_pdf, frases = _anos_do_cru(texto_com_tabelas(text, tabelas)), []
+    for rotulo, valor in tabelas:
+        certo = _com_ano_certo(valor, anos_no_pdf, ano)
+        if certo != valor:
+            print(f"  [CALENDARIO] ano errado na tabela do PDF: {rotulo}: {valor} -> {certo or 'linha removida'}")
+        if certo:
+            frases.append(f"{rotulo}: {_valor_por_extenso(certo).rstrip('.')}.")
+    return frases
+
+def structure_calendar_text(text, tabelas=()):
+    """Estrutura o calendario em um evento por linha, conferindo as datas contra o texto do PDF.
+
+    O LLM le as observacoes de cada mes; as tabelas do fim entram escritas pelo codigo (linhas_das_tabelas), porque
+    a conferencia ve datas e nao rotulos, e um rotulo trocado pelo LLM passaria.
+
+    Args:
+        text: saida do extract_calendar_text.
+        tabelas: saida do tabelas_do_calendario.
+
+    Returns:
+        Par (texto, conferencia): a melhor de ate 3 leituras (a primeira sem divergencia nenhuma, ou a
+        com menos datas de ano errado e, entre essas, com menos datas omitidas e inventadas), seguida das
+        linhas das tabelas, e o dict com a contagem de cada campo de CAMPOS_DE_DIVERGENCIA do texto inteiro
+        e as "leituras" feitas. Sem leitura valida, devolve o texto cru e conferencia None.
     """
     prompt = f"""Este e o texto de um calendario academico do IFRS Campus Canoas, extraido de PDF (grades de dias misturadas com observacoes por mes).
                 Extraia CADA evento datado em uma frase simples, uma por linha, sem texto adicional.
                 Cada linha do calendario no formato "DIA - Nome do evento" (ou "DIA a DIA - Nome") pertence ao mes da secao em que aparece. Componha a data completa com dia, mes e ano.
                 A PRIMEIRA linha da saida e obrigatoriamente "Ano do calendario: AAAA".
                 Percorra o documento inteiro: inclua todos os meses, inclusive os do ano seguinte que o calendario trouxer (ex: janeiro e fevereiro do proximo ano). Nao pare em dezembro.
-                Inclua tambem as tabelas do fim do documento, uma linha por celula datada: periodo letivo de cada nivel e de cada semestre ou trimestre, matricula online, processamento, homologacao e ajustes de matricula, e a lista de feriados. Nomeie o nivel e o semestre em cada linha.
+                Se o texto trouxer as tabelas do fim do documento, inclua-as, uma linha por celula datada: periodo letivo de cada nivel e de cada semestre ou trimestre, matricula online, processamento, homologacao e ajustes de matricula, e a lista de feriados. Nomeie o nivel e o semestre em cada linha.
                 Use so as datas escritas no documento; evento com dia a definir ("xx") fica com "data a definir" e o mes.
 
                 Formato de saida, um por linha:
@@ -238,7 +506,7 @@ def structure_calendar_text(text):
                 Nao inclua a grade de dias, so os eventos. Nao escreva nada alem das frases.
 
                 {text}"""
-    melhor, conferencia, revisao = None, None, ""
+    melhor, leituras, pontuacao_melhor, revisao = None, 0, None, ""
     for attempt in range(3):
         try:
             content = (llm.completar(prompt + revisao, temperatura=0.3, leve=True) or "").strip()
@@ -247,21 +515,28 @@ def structure_calendar_text(text):
             print(f"  ERRO estruturação calendário (tentativa {attempt+1}/3): {e}")
             time.sleep(wait)
             continue
-        if not content.lower().startswith("ano do calend"):
+        if not _ANO_DO_CALENDARIO.match(content):
             continue
 
-        # fica com a leitura de menos divergencias; para na primeira sem nenhuma
-        omitidas, inventadas = confere_calendario(text, content)
-        if conferencia is None or len(omitidas) + len(inventadas) < conferencia["omitidas"] + conferencia["inventadas"]:
-            melhor = content
-            conferencia = {"omitidas": len(omitidas), "inventadas": len(inventadas)}
-        conferencia["leituras"] = attempt + 1
-        if not omitidas and not inventadas:
+        # fica com a leitura de menos datas de ano errado e depois de menos divergencias; para na limpa
+        conferida = confere_calendario(text, content)
+        pontuacao = (len(conferida.ano_fora) + len(conferida.ano_divergente),
+                     len(conferida.omitidas) + len(conferida.inventadas))
+        if pontuacao_melhor is None or pontuacao < pontuacao_melhor:
+            melhor, pontuacao_melhor = content, pontuacao
+        leituras = attempt + 1
+        if pontuacao == (0, 0):
             break
-        revisao = _revisao_do_calendario(omitidas, inventadas)
+        revisao = _revisao_do_calendario(conferida)
+    cru = texto_com_tabelas(text, tabelas)
     if melhor is None:
-        return text, None
-    return melhor, conferencia
+        return cru, None
+
+    # texto inteiro, com as tabelas escritas pelo codigo, conferido de novo contra o PDF
+    ano = int(_ANO_DO_CALENDARIO.match(melhor).group(1))
+    melhor = "\n".join([melhor, *linhas_das_tabelas(text, tabelas, ano)])
+    conferida = confere_calendario(cru, melhor)
+    return melhor, {**{campo: len(getattr(conferida, campo)) for campo in CAMPOS_DE_DIVERGENCIA}, "leituras": leituras}
 
 def structure_schedule_text(text):
     prompt = f"""Extraia as informações de professor e disciplina deste horário em frases simples. Adicione o ano primeiro
@@ -706,26 +981,26 @@ def parse_pdf(pdf_info, content):
             # anti-alucinacao); a dos outros campi e cortada. sem secao de Canoas ou sem registro valido,
             # entra o texto do PDF sem os outros campi, e o PDF ganha source_hash e nao volta no run seguinte
             periodo = _periodo_from_url(url)
-            canoas  = "".join(trecho for campus, trecho in secoes_de_campus(text) or [] if campus and e_canoas(campus))
+            canoas  = "".join(trecho for campus, trecho in secoes_de_campus(text, url) or [] if campus and e_canoas(campus))
             linhas  = structure_vagas_table(canoas, periodo) if canoas else ""
             if linhas:
                 resultado["is_vagas"] = True
                 text = linhas
             else:
-                text = sem_outros_campi(text)
+                text = sem_outros_campi(text, url)
             if periodo:
                 resultado["published_at"] = periodo.split("/")[0]
                 resultado["date_source"]  = "periodo_ingresso"
             print(f"  [VAGAS] {url} -> {len(linhas.splitlines())} cursos de Canoas | periodo={periodo}")
         elif not is_scanned and is_calendar_pdf(url, text):
             # calendario: reextrai por blocos posicionais para amarrar evento ao mes correto
-            text, conferencia = structure_calendar_text(extract_calendar_text(doc))
+            text, conferencia = structure_calendar_text(extract_calendar_text(doc), tabelas_do_calendario(doc))
             # so o calendario estruturado vira um chunk por evento; o texto cru devolvido numa falha
             # do LLM segue no fatiamento por tamanho. data omitida ou inventada fica no relatorio
             if conferencia is not None:
                 resultado["is_calendar"] = True
                 resultado["calendar_check"] = conferencia
-                if conferencia["omitidas"] or conferencia["inventadas"]:
+                if calendario_divergente(conferencia):
                     print(f"  [CALENDARIO] {url} -> datas divergentes do PDF: {conferencia}")
             ano = extract_date_from_text(text)
             if ano:
@@ -797,13 +1072,12 @@ def run_pdf_parser(pdfs_dirty, estado):
         "amostras": {"pii_barrado": pii_urls[:15], "outro_campus": outro_campus_urls[:15],
                      "erro_download_ou_parse": pdf_errors[:15]},
         # leitura que entrou mas pede olho humano: grade que saiu do layout lido pelas coordenadas
-        # (caiu na visao) e calendario com data omitida ou inventada em relacao ao PDF
+        # (caiu na visao) e calendario com data omitida, inventada ou de ano errado em relacao ao PDF
         "a_conferir": {
             "grade_fora_das_coordenadas": [{"url": r["source_url"], "schedule_source": r.get("schedule_source")}
                                            for r in results if r.get("is_schedule") and r.get("schedule_source") != "coordenadas"],
             "calendario_com_datas_divergentes": [{"url": r["source_url"], **r["calendar_check"]} for r in results
-                                                 if (r.get("calendar_check") or {}).get("omitidas")
-                                                 or (r.get("calendar_check") or {}).get("inventadas")],
+                                                 if calendario_divergente(r.get("calendar_check"))],
         },
     }
     (PARSED_DIR / "pdfs_parse_report.json").write_text(

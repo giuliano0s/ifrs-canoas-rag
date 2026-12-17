@@ -13,6 +13,10 @@ leve), entao MRR e citacao exigem re-coletar o caso ao promove-lo a golden.
 Cada turno e lido pela API v2 de observacoes como a observacao raiz "chat" (no Langfuse v4 nao ha
 objeto de trace: o turno e a raiz, com o registro no metadata dela), dos ultimos `dias` dias.
 
+O arquivo local e o acervo: o Langfuse (plano gratuito) so devolve os turnos dos ultimos 30 dias, entao cada
+execucao soma os turnos novos aos ja guardados. O turno ja guardado fica como esta, porque o texto dos chunks
+foi lido mais perto da data da pergunta e a base muda. Sem rodar a cada 30 dias, os turnos do intervalo se perdem.
+
 Local (usa as chaves de leitura do .env: LANGFUSE_* e UPSTASH_*). Uso:
     python -m eval.harvest_producao [limite] [dias]
 """
@@ -98,40 +102,75 @@ def _hydrata_textos(ids):
     return textos
 
 
+def _guardados(caminho):
+    """Registros de producao ja guardados no arquivo local.
+
+    Args:
+        caminho: arquivo jsonl da coleta de producao; pode nao existir.
+
+    Returns:
+        Lista dos registros, na ordem do arquivo.
+    """
+    if not os.path.exists(caminho):
+        return []
+    with open(caminho, encoding="utf-8") as arquivo:
+        return [json.loads(linha) for linha in arquivo if linha.strip()]
+
+
 def harvest(limite=500, dias=180):
-    # puxa os turnos, faz um unico fetch em lote de todos os ids e reescreve no formato da coleta
-    traces = _traces_langfuse(limite, dias)
+    """Soma ao arquivo local os turnos de producao que ele ainda nao tem, do mais recente para o mais antigo.
+
+    Args:
+        limite: numero maximo de turnos lidos do Langfuse.
+        dias: janela de busca, contada a partir de agora.
+
+    Returns:
+        Par (turnos novos, total de turnos no arquivo).
+    """
+
+    # turnos ainda nao guardados, com um unico fetch em lote dos ids deles
+    guardados = _guardados(SAIDA)
+    conhecidos = {registro["case_id"] for registro in guardados}
+    traces = [(trace_id, meta) for trace_id, meta in _traces_langfuse(limite, dias)
+              if f"prod-{trace_id}" not in conhecidos]
     todos_ids = [cid for _, m in traces
                  for b in (m.get("buscas") or [])
                  for cid in b.get("contexto_ids", [])]
     textos = _hydrata_textos(todos_ids)
 
+    # cada turno no formato da coleta, com o texto dos chunks que o agente leu
+    novos = []
+    for trace_id, m in traces:
+        buscas = []
+        for b in (m.get("buscas") or []):
+            ids = b.get("contexto_ids", [])
+            id2url = {h.get("id"): h.get("url") for h in b.get("hits", [])}
+            buscas.append({
+                "query": b.get("query"),
+                "hits": b.get("hits", []),
+                "contexto_urls": [id2url.get(cid) for cid in ids],
+                "contexto_ids": ids,
+                "chunks_textos": [textos.get(cid, "") for cid in ids],
+            })
+        novos.append({
+            "case_id": f"prod-{trace_id}", "run": 0,
+            "input": m.get("input"), "erro": m.get("erro"),
+            "acao_real": m.get("acao_real"), "resposta": m.get("resposta"),
+            "buscas": buscas,
+            "modelo": m.get("modelo"), "prompt_versao": m.get("prompt_versao"),
+            "ts": m.get("ts"), "session_id": m.get("session_id"), "user_id": m.get("user_id"), "origem": "producao",
+        })
+
+    # acervo completo num arquivo temporario que so entao toma o lugar do anterior
+    todos = sorted(novos + guardados, key=lambda registro: registro.get("ts") or "", reverse=True)
     os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
-    n = 0
-    with open(SAIDA, "w", encoding="utf-8") as f:
-        for trace_id, m in traces:
-            buscas = []
-            for b in (m.get("buscas") or []):
-                ids = b.get("contexto_ids", [])
-                id2url = {h.get("id"): h.get("url") for h in b.get("hits", [])}
-                buscas.append({
-                    "query": b.get("query"),
-                    "hits": b.get("hits", []),
-                    "contexto_urls": [id2url.get(cid) for cid in ids],
-                    "contexto_ids": ids,
-                    "chunks_textos": [textos.get(cid, "") for cid in ids],
-                })
-            rec = {
-                "case_id": f"prod-{trace_id}", "run": 0,
-                "input": m.get("input"), "erro": m.get("erro"),
-                "acao_real": m.get("acao_real"), "resposta": m.get("resposta"),
-                "buscas": buscas,
-                "modelo": m.get("modelo"), "prompt_versao": m.get("prompt_versao"),
-                "ts": m.get("ts"), "session_id": m.get("session_id"), "user_id": m.get("user_id"), "origem": "producao",
-            }
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            n += 1
-    print(f"{n} registros de producao -> {SAIDA} (textos reconstruidos: {len(textos)} chunks)")
+    temporario = SAIDA + ".tmp"
+    with open(temporario, "w", encoding="utf-8") as arquivo:
+        for registro in todos:
+            arquivo.write(json.dumps(registro, ensure_ascii=False) + "\n")
+    os.replace(temporario, SAIDA)
+    print(f"{len(novos)} turnos novos, {len(todos)} no total -> {SAIDA} (textos reconstruidos: {len(textos)} chunks)")
+    return len(novos), len(todos)
 
 
 if __name__ == "__main__":

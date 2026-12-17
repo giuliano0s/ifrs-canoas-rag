@@ -49,9 +49,11 @@ CAMPUS_OUTRO_MAX = 0  # teto de chunks campus_scope="outro" (institucional/multi
 # o "outro" sai ja na busca: sem o filtro, o PDI ocupava ate 57 dos 60 lugares do pool numa query de
 # salas, e a trava acima deixava o contexto com 3 trechos. o chunk de Canoas nao grava o campo
 CAMPUS_FILTRO = "HAS NOT FIELD campus_scope OR campus_scope != 'outro'"
-CANDIDATOS_K = 300  # candidatos pedidos ao Upstash so com id e score, antes de buscar o metadata dos
-                    # FETCH_K melhores: a busca do indice e aproximada, e pedindo so 60 ela explora menos
-                    # e perde vizinhos (recall@60 de 96%, minimo 82%; com 300, 99,4%, minimo 97%; +150 ms)
+CANDIDATOS_K = 1000  # candidatos pedidos ao Upstash so com id e score (1000 e o teto dele), antes de buscar o
+                     # metadata dos FETCH_K melhores: a busca do indice e aproximada, pedindo pouco ela perde
+                     # vizinhos, e mais ainda os de documento regravado. contra a busca exata sobre a base
+                     # inteira, em 200 consultas reais (17/12/2026): com 300, recall@60 medio de 98,8% e minimo
+                     # de 48%; com 1000, 99,8% e 92%, por +37 ms
 Hit = namedtuple("Hit", "id score metadata")
 CURSO_PENALTY = 0.35  # penalidade no rerank para chunk de curso DIFERENTE do citado na pergunta
                       # (metadata curso_escopo), SEM cap: doc de outro curso pode ser pertinente, entao
