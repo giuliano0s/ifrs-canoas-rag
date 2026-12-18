@@ -12,7 +12,7 @@
   "tads": 298,
   "tec-admin": 292,
   "tec-comercio": 206,
-  "tec-desenv-sistemas": 298,
+  "tec-desenv-sistemas": 299,
   "tec-eletronica": 195,
   "tec-manutencao-informatica": 71
  },
@@ -368,11 +368,9 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "9bb54bb59cf11c86",
-   "cursos": [
-    "gpi"
-   ],
-   "estrutura": "varios_sem_secoes",
+   "chave": "9b65bc109caf14f3",
+   "cursos": [],
+   "estrutura": "generico",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -482,7 +480,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/?s=Socialtec": {
-   "chave": "3cc8c138a1248dd0",
+   "chave": "8a183a233cd5d54e",
    "cursos": [
     "gpi"
    ],
@@ -1165,6 +1163,21 @@
     "78132fd4ac4cee71": null
    }
   },
+  "https://ifrs.edu.br/canoas/campus-sedia-quatro-formaturas-de-cursos-tecnicos-integrados-em-duas-noites/": {
+   "chave": "42cdea4a0b88f972",
+   "cursos": [
+    "tec-desenv-sistemas",
+    "tec-admin",
+    "tec-eletronica",
+    "tec-comercio"
+   ],
+   "estrutura": "varios_com_secoes",
+   "so_ligacao": false,
+   "trechos": {
+    "4a6f41523e542221": null,
+    "4ff766de3ee9870f": "tec-desenv-sistemas"
+   }
+  },
   "https://ifrs.edu.br/canoas/cerimonia-de-formatura-dos-cursos-tecnicos-integrados/": {
    "chave": "1e33c0b0774920fe",
    "cursos": [
@@ -1743,16 +1756,9 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "e6c6e5281e07c503",
-   "cursos": [
-    "gpi",
-    "esp-educacao",
-    "esp-linguagens",
-    "tads",
-    "logistica",
-    "matematica"
-   ],
-   "estrutura": "varios_sem_secoes",
+   "chave": "6e95e76e052eb0d9",
+   "cursos": [],
+   "estrutura": "generico",
    "so_ligacao": false,
    "trechos": {}
   },
@@ -1770,7 +1776,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/categorias/pesquisa/": {
-   "chave": "bb841a7791d94ac3",
+   "chave": "b33073c034b320be",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -2717,7 +2723,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/institucional/servidores/": {
-   "chave": "d122e54d76d903b0",
+   "chave": "6382e519c4a8dca0",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -7414,7 +7420,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2024/12/Resolucao-nro-23_2024-Aprova-o-Calendario-Academico-2025-do-Campus-Canoas-com-calendario-anexo.pdf": {
-   "chave": "731181fe8dfe54d0",
+   "chave": "17ac7e9a0c8ecca7",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -7995,7 +8001,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2025/11/2026-Calendario-2026-Campus-Canoas.pdf": {
-   "chave": "9987969921bfc8e4",
+   "chave": "6dc998068eeb5b9b",
    "cursos": [],
    "estrutura": "generico",
    "so_ligacao": false,
@@ -9124,7 +9130,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao-12/": {
-   "chave": "925109ef39d0289e",
+   "chave": "e1acaca6c0ba6eee",
    "cursos": [
     "tec-admin"
    ],
@@ -9142,7 +9148,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-comercio/": {
-   "chave": "55100092b3f22d90",
+   "chave": "c31b17a6a03fed4d",
    "cursos": [
     "tec-comercio"
    ],
@@ -9169,7 +9175,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "8b28f833d668aa21",
+   "chave": "94f55b6e9c53c71d",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9196,7 +9202,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-logistica-2/": {
-   "chave": "b1b309fac4744f1b",
+   "chave": "983d8792372c42a3",
    "cursos": [
     "logistica"
    ],

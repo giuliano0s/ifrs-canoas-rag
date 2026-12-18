@@ -143,6 +143,23 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/dispensa-de-licitacao-no-540-2026-manutencao-predial-corretiva-e-preventiva-para-o-ifrs-reitoria/": {
+  "titulo": "Dispensa de Licitação nº 540/2026 – Manutenção predial corretiva e preventiva para o IFRS – Reitoria",
+  "data": "18/12/2026",
+  "categorias": [
+   "Dispensa de Licitação",
+   "Licitação"
+  ],
+  "atualizacao": "18/12/2026 07:49",
+  "hash": "9ae3b41880c34509a127f01816903710b45aca07cbb7e0e6b71050d8233bb0fa",
+  "veredito": null,
+  "entra": false,
+  "motivo": "compra_sem_canoas",
+  "ids": [],
+  "objeto": "manutenção predial corretiva e preventiva para o ifrs – reitoria",
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-01-2026-processo-seletivo-simplificado-para-contratacao-de-estagiarios-vagas-alvorada-gramado-porto-alegre-e-reitoria/": {
   "titulo": "EDITAL DGP-01/2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE ESTAGIÁRIOS, VAGAS: ALVORADA, GRAMADO, PORTO ALEGRE E REITORIA",
   "data": "02/03/2026",
@@ -211,8 +228,8 @@
    "Internos",
    "Pesquisa"
   ],
-  "atualizacao": "08/12/2026 22:48",
-  "hash": "0cfebba69fa307ee6ba59631194cd511f655b09b37aee92941db29756e97a46f",
+  "atualizacao": "17/12/2026 16:18",
+  "hash": "c3abb0a68183241363fdf11849b2555efd2e15c809b06a265261769ff94d5097",
   "veredito": {
    "categoria": "canoas",
    "publico": "estudantes_e_servidores",
@@ -224,17 +241,17 @@
   "motivo": "canoas",
   "ids": [
    "https://ifrs.edu.br/editais/edital-conjunto-no-07-2026-fomento-interno-para-projetos-indissociaveis-de-pesquisa-ensino-e-extensao/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#3",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#4",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#5",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-indissociaveis.docx-5.pdf#6",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#4",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#5",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Edital-Indissociaveis-vf.pdf#6",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/RETIFICACAO-01-ass.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/09/Retificacao_02.docx_1ASS.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_PRELIMINAR_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docx.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_PRELIMINAR_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docx.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_PRELIMINAR_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docx.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_FINAL_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docxass.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/DIVULGAO_FINAL_DAS_PROPOSTAS_HOMOLOGADAS_EDITAL_PROPPI_07.2026_VF.docxass.pdf#1",
    "https://ifrs.edu.br/wp-content/uploads/2026/09/Cpia_de_DIVULGAO__DA_CLASSIFICAO_PARCIAL_DAS_PROPOSTAS__EDITAL_PROPPI_07.20ASS.pdf#0",
@@ -3202,44 +3219,6 @@
   "falhas": 0,
   "tentativas": 0
  },
- "https://ifrs.edu.br/editais/edital-proex-no-42-2025-processo-de-selecao-para-curso-de-extensao-mestre-faustino-ancestralidade-e-oralidade-nas-rezas-dos-ensaios-de-pagamento-de-promessas-no-quilombo-vovo-virgilino/": {
-  "titulo": "EDITAL PROEX Nº 42/2025 –  Processo de seleção para curso de extensão Mestre Faustino: ancestralidade e oralidade nas rezas dos ensaios de pagamento de promessas no Quilombo Vovô Virgilino.",
-  "data": "17/12/2025",
-  "categorias": [
-   "Extensão",
-   "Externos",
-   "Internos"
-  ],
-  "atualizacao": "03/02/2026 16:06",
-  "hash": "8af6e0dd4392465bc0a0246ee111c974bb01b4c99e6d0ae0c3cb99341b31c91c",
-  "veredito": {
-   "categoria": "rede",
-   "publico": "estudantes_e_servidores",
-   "evidencia": "Selecionar membros da comunidade externa e interna para participar do Curso de Extensão “Mestre Faustino: Ancestralidade e oralidade nas Rezas dos Ensaios de Pagamento de Promessas no Quilombo Vovô Virgílino”.",
-   "motivo": "O curso é aberto à comunidade interna do IFRS, incluindo estudantes e servidores de Canoas, embora os encontros presenciais ocorram em Viamão.",
-   "cobertura": 1.0
-  },
-  "entra": true,
-  "motivo": "rede",
-  "ids": [
-   "https://ifrs.edu.br/editais/edital-proex-no-42-2025-processo-de-selecao-para-curso-de-extensao-mestre-faustino-ancestralidade-e-oralidade-nas-rezas-dos-ensaios-de-pagamento-de-promessas-no-quilombo-vovo-virgilino/#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEX-No-42-2025-Selecao-para-o-curso-de-Mestre-Faustino.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEX-No-42-2025-Selecao-para-o-curso-de-Mestre-Faustino.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/EDITAL-PROEX-No-42-2025-Selecao-para-o-curso-de-Mestre-Faustino.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/Retificacao-Edital-Proex-42-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/Retificacao-Edital-Proex-42-2025.pdf#1",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/Retificacao-Edital-Proex-42-2025.pdf#2",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/Retificacao-No-02-do-Edital-PROEX-No-42-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/RETIFICACAO_Resultado_Final_Edital-PROEX-42-2025-1.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/RESULTADO-PRELIMINAR-DO-EDITAL-PROEX-42-2025-RETIFICADO-1.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/RESULTADO-FINAL-DO-EDITAL-PROEX-42-2025-RETIFICACAO-no-02.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/RESULTADO-PRELIMINAR-DO-EDITAL-PROEX-42-2025.pdf#0",
-   "https://ifrs.edu.br/wp-content/uploads/2025/12/Resultado_Final_Edital_Proex_42-2025_Curso_Mestre_Faustino.pdf#0"
-  ],
-  "objeto": null,
-  "falhas": 0,
-  "tentativas": 0
- },
  "https://ifrs.edu.br/editais/edital-proex-no-42-2026-edital-interno-de-selecao-de-estudantes-do-ifrs-para-realizacao-de-exame-de-proficiencia-de-lingua-inglesa-epli-no-campus-caxias-do-sul/": {
   "titulo": "Edital Proex nº 42/2026: Edital interno de seleção de estudantes do IFRS para realização de exame de proficiência de língua inglesa (EPLI), no Campus Caxias do Sul.",
   "data": "15/10/2026",
@@ -3282,6 +3261,34 @@
   "entra": false,
   "motivo": "outro",
   "ids": [],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proex-no-46-2026-selecao-das-criancas-atendidas-no-projeto-cuidotecas-do-ifrs/": {
+  "titulo": "Edital PROEX nº 46/2026 – Seleção das Crianças Atendidas no Projeto Cuidotecas do IFRS",
+  "data": "17/12/2026",
+  "categorias": [
+   "Extensão"
+  ],
+  "atualizacao": "17/12/2026 12:17",
+  "hash": "cf61d884f5620cc6f233db7b9856c2cb6c8b7dc11e910c1c72f03f2decf0d090",
+  "veredito": {
+   "categoria": "outro",
+   "publico": "estudantes_e_servidores",
+   "evidencia": "Poderão participar do processo seletivo as pessoas responsáveis por crianças de 3 (três) a 12 (doze) anos de idade, com e sem deficiência, que tenham concluído o processo de desfralde e atendam a pelo menos um dos seguintes requisitos:",
+   "motivo": "O edital restringe a participação a pessoas vinculadas ao Campus Rio Grande, sem incluir Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "outro_sem_unidade",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proex-no-46-2026-selecao-das-criancas-atendidas-no-projeto-cuidotecas-do-ifrs/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Edital-de-Selecao-das-Criancas-Atendidas-no-Projeto-Cuidotecas-do-IFRS.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Edital-de-Selecao-das-Criancas-Atendidas-no-Projeto-Cuidotecas-do-IFRS.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Edital-de-Selecao-das-Criancas-Atendidas-no-Projeto-Cuidotecas-do-IFRS.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/Edital-de-Selecao-das-Criancas-Atendidas-no-Projeto-Cuidotecas-do-IFRS.pdf#3"
+  ],
   "objeto": null,
   "falhas": 0,
   "tentativas": 0
@@ -4251,6 +4258,38 @@
    "https://ifrs.edu.br/editais/edital-proppi-no-26-2026-selecao-de-grupo-de-pesquisa-para-envio-de-proposta-institucional-a-chamada-publica-de-unidades-embrapii-01-2026-credenciamento-de-unidades-embrapii-em-institutos-federais-d/#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-26_2026-SELECAO-DE-GRUPO-DE-PESQUISA-PARA-ENVIO-DE-PROPOSTA-INSTITUCIONAL-A-CHAMADA-PUBLICA-DE-UNIDADES-EMBRAPII.pdf#0",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-26_2026-SELECAO-DE-GRUPO-DE-PESQUISA-PARA-ENVIO-DE-PROPOSTA-INSTITUCIONAL-A-CHAMADA-PUBLICA-DE-UNIDADES-EMBRAPII.pdf#1"
+  ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proppi-no-27-2026-apoio-a-apresentacao-de-trabalhos-em-eventos-cientificos-no-ambito-da-pesquisa-e-inovacao/": {
+  "titulo": "EDITAL PROPPI Nº 27/2026 APOIO À APRESENTAÇÃO DE TRABALHOS EM EVENTOS CIENTÍFICOS NO ÂMBITO DA PESQUISA E INOVAÇÃO",
+  "data": "17/12/2026",
+  "categorias": [
+   "Internos",
+   "Pesquisa"
+  ],
+  "atualizacao": "17/12/2026 14:13",
+  "hash": "25572d75851ee6a82816e614720edd3f0272d5edf1cdf05c240f1072043fda53",
+  "veredito": {
+   "categoria": "rede",
+   "publico": "estudantes_e_servidores",
+   "evidencia": "O presente edital visa incentivar e apoiar a participação de servidores, professores visitantes e discentes na apresentação de trabalhos em eventos científicos oriundos de projetos de pesquisa, pós-graduação e inovação e projetos indissociáveis de ensino, pesquisa e extensão institucionalizados, vigentes ou encerrados, no IFRS.",
+   "motivo": "O edital é institucional e permite a participação de estudantes e servidores de qualquer campus, incluindo Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": true,
+  "motivo": "rede",
+  "ids": [
+   "https://ifrs.edu.br/editais/edital-proppi-no-27-2026-apoio-a-apresentacao-de-trabalhos-em-eventos-cientificos-no-ambito-da-pesquisa-e-inovacao/#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#0",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#1",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#2",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#3",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#4",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#5",
+   "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-PROPPI-No-27_2026-APOIO-A-APRESENTACAO-DE-TRABALHOS-EM-EVENTOS-CIENTIFICOS-NO-AMBITO-DA-PESQUISA-E-INOVACAO.docx.pdf#6"
   ],
   "objeto": null,
   "falhas": 0,
