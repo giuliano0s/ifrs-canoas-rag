@@ -217,6 +217,29 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/edital-conjunto-no-02-2026-inscricoes-para-credenciamento-em-fluxo-continuo-de-agricultores-familiares-produtores-agroecologicos-e-produtores-organicos-para-participacao-nas-feiras-do-ifrs/": {
+  "titulo": "EDITAL CONJUNTO Nº 02/2026 – INSCRIÇÕES PARA CREDENCIAMENTO EM FLUXO CONTÍNUO DE AGRICULTORES FAMILIARES, PRODUTORES AGROECOLÓGICOS E PRODUTORES ORGÂNICOS PARA PARTICIPAÇÃO NAS FEIRAS DO IFRS – REITORIA E CAMPUS BENTO GONÇALVES",
+  "data": "21/12/2026",
+  "categorias": [
+   "Ensino",
+   "Extensão"
+  ],
+  "atualizacao": "21/12/2026 12:12",
+  "hash": "1c963894ed90a3ec894ff91998a38d012dbfbcb4d9f2d50614b713802ae0ce38",
+  "veredito": {
+   "categoria": "outro",
+   "publico": "externo",
+   "evidencia": "As feiras serão realizadas nos seguintes locais: \nI - Reitoria do IFRS, localizada na Rua General Osório, nº 348, Bairro Centro, Bento Gonçalves /RS; \nII - IFRS - Campus Bento Gonçalves, localizado na Avenida Osvaldo Aranha, nº 540, Bairro Juventude da Enologia, Bento Gonçalves/RS.",
+   "motivo": "O edital é restrito à Reitoria e ao Campus Bento Gonçalves, sem participação ou impacto específico para Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": false,
+  "motivo": "outro",
+  "ids": [],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-conjunto-no-07-2026-fomento-interno-para-projetos-indissociaveis-de-pesquisa-ensino-e-extensao/": {
   "titulo": "EDITAL CONJUNTO Nº 07/2026 – FOMENTO INTERNO PARA PROJETOS INDISSOCIÁVEIS DE PESQUISA, ENSINO E EXTENSÃO",
   "data": "14/09/2026",
@@ -2437,6 +2460,28 @@
    "https://ifrs.edu.br/wp-content/uploads/2026/12/EDITAL-No-36.pdf#2",
    "https://ifrs.edu.br/wp-content/uploads/2026/12/ANEXO-I-Eventos-no-Exterior.docx#0"
   ],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
+ "https://ifrs.edu.br/editais/edital-proen-no39-2026-selecao-para-substituicao-de-tutor-do-programa-de-educacao-tutorial-pet-conexoes-gestao-ambiental/": {
+  "titulo": "EDITAL PROEN Nº39/2026 – SELEÇÃO PARA SUBSTITUIÇÃO DE TUTOR DO PROGRAMA DE EDUCAÇÃO TUTORIAL – PET CONEXÕES – GESTÃO AMBIENTAL",
+  "data": "21/12/2026",
+  "categorias": [
+   "Ensino"
+  ],
+  "atualizacao": "21/12/2026 11:34",
+  "hash": "fd32392f9a56956b11aba25ec271efc6c4b41ec1cf39fd6dd838a2ec9cc332f0",
+  "veredito": {
+   "categoria": "outro",
+   "publico": "servidores",
+   "evidencia": "II - estar lotado/a no Campus Porto Alegre do IFRS;",
+   "motivo": "O edital seleciona exclusivamente docente lotado no Campus Porto Alegre, sem participação ou impacto específico para Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": false,
+  "motivo": "outro",
+  "ids": [],
   "objeto": null,
   "falhas": 0,
   "tentativas": 0
