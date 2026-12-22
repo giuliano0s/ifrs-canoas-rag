@@ -2,18 +2,18 @@
  "contagem": {
   "assistente-adm": 5,
   "automacao": 63,
-  "eng-eletronica": 252,
+  "eng-eletronica": 247,
   "esp-educacao": 59,
   "esp-linguagens": 102,
   "gpi": 204,
-  "logistica": 175,
-  "matematica": 219,
+  "logistica": 173,
+  "matematica": 218,
   "operador-computador": 8,
-  "tads": 298,
-  "tec-admin": 292,
+  "tads": 297,
+  "tec-admin": 298,
   "tec-comercio": 206,
-  "tec-desenv-sistemas": 299,
-  "tec-eletronica": 195,
+  "tec-desenv-sistemas": 306,
+  "tec-eletronica": 201,
   "tec-manutencao-informatica": 71
  },
  "documentos": {
@@ -2095,15 +2095,15 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/ensino/horarios-das-aulas/": {
-   "chave": "e5f13665fc578967",
+   "chave": "e94dedb90a567751",
    "cursos": [
+    "gpi",
     "tads",
     "tec-desenv-sistemas",
     "tec-admin",
     "tec-eletronica",
     "tec-comercio",
     "logistica",
-    "automacao",
     "matematica",
     "eng-eletronica"
    ],
@@ -9149,7 +9149,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "6ffdbacb7a665b45",
+   "chave": "b6c12190fbb1916d",
    "cursos": [
     "tec-admin"
    ],
@@ -9167,7 +9167,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas-2/": {
-   "chave": "59880bd6e4d974b0",
+   "chave": "e95acaf214d49eef",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9176,7 +9176,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-desenvolvimento-de-sistemas/": {
-   "chave": "6f7bc73f499035dc",
+   "chave": "38eba29f8745f5e2",
    "cursos": [
     "tec-desenv-sistemas"
    ],
@@ -9185,7 +9185,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "8b28f833d668aa21",
+   "chave": "4836e5618e58ad97",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9194,7 +9194,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "aab3c7d53c18cab4",
+   "chave": "261cdf933efe8518",
    "cursos": [
     "tec-eletronica"
    ],
