@@ -962,6 +962,26 @@
   "falhas": 0,
   "tentativas": 0
  },
+ "https://ifrs.edu.br/editais/edital-ifrstecnoparque-01-2026-processo-seletivo-simplificado-para-contratacao-de-bolsistas-programa-de-desenvolvimento-tecnologico-para-cadeias-agroalimentares-sustentaveis-e-bioinsumos/": {
+  "titulo": "EDITAL IFRSTECNOPARQUE 01/2026 | PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE BOLSISTAS | PROGRAMA DE DESENVOLVIMENTO TECNOLÓGICO PARA CADEIAS AGROALIMENTARES SUSTENTÁVEIS E BIOINSUMOS",
+  "data": "22/12/2026",
+  "categorias": [],
+  "atualizacao": "22/12/2026 12:09",
+  "hash": "35c73011a0ac580906e44238aae6999ea09ee994c8593254ee1dd45c8f5862ae",
+  "veredito": {
+   "categoria": "outro",
+   "publico": "estudantes",
+   "evidencia": "I - Campus Alvorada: Cursos de Ensino Médio Integrado em Meio Ambiente; Áudio e Vídeo; ou Informática, admitidos estudantes regularmente matriculados, no ano de 2027, do 2º (segundo) ao 4º (quarto) ano do curso ;",
+   "motivo": "O edital oferece bolsas exclusivamente para estudantes vinculados aos campi Alvorada e Viamão, sem vagas ou participação para Canoas.",
+   "cobertura": 1.0
+  },
+  "entra": false,
+  "motivo": "outro",
+  "ids": [],
+  "objeto": null,
+  "falhas": 0,
+  "tentativas": 0
+ },
  "https://ifrs.edu.br/editais/edital-n-01-2026-processo-seletivo-simplificado-para-contratacao-de-bolsista-professor-para-o-curso-de-cuidador-de-idosos-do-ifrs-campus-zona-norte/": {
   "titulo": "EDITAL N° 01/2026 – Processo Seletivo Simplificado para contratação de bolsista Professor para o curso de Cuidador de Idosos do IFRS Campus Zona Norte",
   "data": "30/01/2026",
