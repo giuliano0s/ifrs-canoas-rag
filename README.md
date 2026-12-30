@@ -14,7 +14,8 @@ O projeto realiza:
 - Recuperação semântica de contexto
 - Geração de respostas com a OpenAI (GPT-6 Luna no atendimento, GPT-5.6 Luna na ingestão), com a resposta transmitida enquanto é escrita
 - Etiqueta de curso em cada trecho (regras objetivas e um classificador por LLM), para a informação de um curso não ser dada como de outro
-- Checagens determinísticas na saída (vazamento do prompt, ressalva de ano, soma inventada, nível da data, "hoje" e prazo contra a data do pedido)
+- Situação de cada evento datado em relação à data da pergunta ("daqui a 6 dias", "já passou") escrita no contexto pelo código, para o modelo não comparar datas sozinho
+- Checagens determinísticas na saída (vazamento do prompt, ressalva de ano, soma inventada, nível da data, "hoje" e prazo contra a data do pedido, data que não está em nenhum documento lido)
 - Proteção contra abuso: rate limit por dispositivo com teto por IP, tetos de tamanho de entrada e teto global de uso diário
 - Telemetria opcional de produção com Langfuse (perguntas reais viram novos casos de teste)
 - Backend stateless pronto para deploy serverless no Vercel
@@ -49,9 +50,12 @@ O projeto realiza:
 ├── data/                 # Dados brutos e processados
 ├── eval/                 # Bateria de testes (golden set + validador)
 ├── pipelines/            # Ingestão modular (crawler, parsers, chunker, ingest, editais, cursos + orquestrador)
+│   └── migrations/       # Migrações versionadas da base (backup, aplicar, verificar, reverter)
 ├── rag/                  # Lógica RAG
+├── tests/                # Testes sem rede nem LLM
 ├── ui/                   # Interface web
-├── requirements.txt
+├── requirements.txt      # Só a produção (Vercel)
+├── requirements-dev.txt  # Produção + ingestão + avaliação
 └── README.md
 ```
 
@@ -76,7 +80,7 @@ O conteúdo coletado é convertido em texto estruturado.
 
 PDFs são processados utilizando PyMuPDF.
 Tabelas de horário (grades) são lidas pelas coordenadas do PDF, porque a extração de texto embaralha a tabela 2D; o conteúdo é reorganizado por professor, e a visão multimodal fica como reserva quando o layout muda.
-Calendários, quadros de vagas e planilhas são estruturados por LLM, com conferência contra o texto original.
+Calendários, quadros de vagas e planilhas são estruturados por LLM, com conferência contra o texto original (dia, mês e ano de cada data do calendário; par curso e total das vagas; cada linha da planilha). As tabelas do fim do calendário (período letivo, matrícula, feriados) são lidas célula a célula pelo código, sem LLM.
 A data de publicação de cada documento é inferida por LLM a partir do início e do fim do próprio documento.
 
 ## 3. Chunking
@@ -261,9 +265,25 @@ python -m eval.run_eval validar
 O `validar` gera automaticamente `eval/runs/relatorio.md`: um placar por fase, o que o assistente acertou e o que errou (com o motivo de cada falha). O juiz das fases 5-6 tem dois modos, via a variável `EVAL_JUDGE`:
 
 - **`claude`** (padrão): não usa API paga; o próprio Claude Code avalia as respostas.
-
-Um conjunto de controle (`EVAL_CONJUNTO=controle`), que nunca ajusta prompt nem código, serve de régua de não-regressão.
 - **`gemini`**: avalia chamando a API do Gemini, num comando só (`EVAL_JUDGE=gemini python -m eval.run_eval validar`).
+
+Um conjunto de controle (`EVAL_CONJUNTO=controle`), que nunca ajusta prompt nem código, serve de régua de não-regressão. A checagem de dados inventados (`python -m eval.ancoragem eval/runs/coleta.jsonl`) confere cada data, número, valor, e-mail e endereço das respostas contra o que o agente leu, sem rede nem LLM.
+
+---
+
+# Testes
+
+Os testes não usam rede nem LLM e rodam como módulo a partir da raiz, um arquivo por vez:
+
+```bash
+python -m tests.test_agenda
+```
+
+No Windows (PowerShell), todos de uma vez:
+
+```powershell
+Get-ChildItem tests\test_*.py | ForEach-Object { .venv\Scripts\python.exe -m "tests.$($_.BaseName)" }
+```
 
 ---
 
@@ -280,7 +300,7 @@ Cadastre no painel do Vercel as variáveis de ambiente, usando o token read-only
 - `GEMINI_API_KEY_T1` (embedding da pergunta)
 - `OPENAI_API_KEY` (geração; o modelo vem da tabela `PERFIS` em `rag/llm.py`)
 - `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `LANGFUSE_HOST` (opcionais; ligam a telemetria em produção)
-- `GLOBAL_DAILY_MAX` (opcional; teto de requisições por dia, default 2000)
+- `GLOBAL_DAILY_MAX` (opcional; teto de requisições por dia, default 6000)
 
 Não cadastre `UPSTASH_WRITE_API_KEY` no Vercel. Ela é usada apenas na ingestão local. Diferente dela, as chaves do Langfuse VÃO no Vercel, pois a telemetria roda em produção.
 
@@ -299,7 +319,7 @@ Agente decide: buscar ou pedir esclarecimento
    ↓
 Busca vetorial no Upstash + reordenação (data, campus, curso)
    ↓
-Construção do contexto (com data e curso de cada trecho)
+Construção do contexto (com data e curso de cada trecho e a situação de cada evento datado)
    ↓
 GPT-6 Luna gera a resposta em streaming (ou informa que não encontrou)
    ↓
