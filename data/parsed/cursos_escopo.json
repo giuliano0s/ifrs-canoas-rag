@@ -368,7 +368,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/": {
-   "chave": "03208e6e0bf0611f",
+   "chave": "c1a4735d57aff8dc",
    "cursos": [
     "gpi",
     "tec-eletronica",
@@ -1761,7 +1761,7 @@
    "trechos": {}
   },
   "https://ifrs.edu.br/canoas/editais/": {
-   "chave": "4b841ba02c8c5a0b",
+   "chave": "002030c3e38a8b74",
    "cursos": [
     "gpi",
     "esp-educacao",
@@ -8581,6 +8581,39 @@
    "so_ligacao": false,
    "trechos": {}
   },
+  "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/12/ANEXO-I-EDITAL-No-53-2026-GAB-CAN-FORMULARIO-DE-INSCRICAO-PROCESSO-DE-INGRESSO-POR-TRANSFERENCIA.pdf": {
+   "chave": "e36de9ee1397a9aa",
+   "cursos": [
+    "tec-desenv-sistemas",
+    "tec-admin",
+    "tec-eletronica"
+   ],
+   "estrutura": "varios_sem_secoes",
+   "so_ligacao": false,
+   "trechos": {}
+  },
+  "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/12/EDITAL-No-52-2026-GAB-CAN-PROCESSO-PARA-TROCA-DE-TURNO-NOS-CURSOS-TECNICOS-INTEGRADOS-AO-ENSINO-MEDIO-DO-IFRS-–-CAMPUS-CANOAS.pdf": {
+   "chave": "32a2342a36f1f8eb",
+   "cursos": [
+    "tec-desenv-sistemas",
+    "tec-admin",
+    "tec-eletronica"
+   ],
+   "estrutura": "varios_sem_secoes",
+   "so_ligacao": false,
+   "trechos": {}
+  },
+  "https://ifrs.edu.br/canoas/wp-content/uploads/sites/6/2026/12/EDITAL-No-53-2026-GAB-CAN-PROCESSO-DE-INGRESSO-POR-TRANSFERENCIA-EXTERNA-PARA-CURSOS-TECNICOS-INTEGRADOS-AO-ENSINO-MEDIO-DO-IFRS-CANOAS.pdf": {
+   "chave": "18c04da14cebdc1a",
+   "cursos": [
+    "tec-desenv-sistemas",
+    "tec-admin",
+    "tec-eletronica"
+   ],
+   "estrutura": "varios_sem_secoes",
+   "so_ligacao": false,
+   "trechos": {}
+  },
   "https://ifrs.edu.br/canoas/xiii-semana-academica-da-matematica-reuniu-estudantes-e-professores/": {
    "chave": "fcb3c2a717643985",
    "cursos": [
@@ -9140,7 +9173,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao-12/": {
-   "chave": "e1acaca6c0ba6eee",
+   "chave": "c21f7e7e134d8bc3",
    "cursos": [
     "tec-admin"
    ],
@@ -9149,7 +9182,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-administracao/": {
-   "chave": "3da46ad0734fd608",
+   "chave": "6ffdbacb7a665b45",
    "cursos": [
     "tec-admin"
    ],
@@ -9185,7 +9218,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica-3/": {
-   "chave": "8b28f833d668aa21",
+   "chave": "39487010615f1fa7",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9194,7 +9227,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnico-em-eletronica/": {
-   "chave": "aab3c7d53c18cab4",
+   "chave": "7e1796e792f0de95",
    "cursos": [
     "tec-eletronica"
    ],
@@ -9212,7 +9245,7 @@
    "trechos": {}
   },
   "https://ingresso.ifrs.edu.br/2026/cursos/tecnologia-em-logistica-2/": {
-   "chave": "80d5aa8353fdc3d9",
+   "chave": "9970ba393a94d329",
    "cursos": [
     "logistica"
    ],
@@ -9380,6 +9413,22 @@
   },
   "https://ingresso.ifrs.edu.br/2027/wp-content/uploads/sites/39/2026/09/EDITAL-No-15-2026-EDITAL-DE-INGRESSO-DE-ESTUDANTES-NO-PRIMEIRO-SEMESTRE-DE-2027-4.pdf": {
    "chave": "7db130957da05c1d",
+   "cursos": [
+    "tec-desenv-sistemas",
+    "tec-admin",
+    "tec-eletronica",
+    "tec-comercio",
+    "logistica",
+    "matematica",
+    "eng-eletronica",
+    "eng-mecanica"
+   ],
+   "estrutura": "varios_sem_secoes",
+   "so_ligacao": false,
+   "trechos": {}
+  },
+  "https://ingresso.ifrs.edu.br/2027/wp-content/uploads/sites/39/2026/09/EDITAL-No-15-2026-EDITAL-DE-INGRESSO-DE-ESTUDANTES-NO-PRIMEIRO-SEMESTRE-DE-2027-5.pdf": {
+   "chave": "cbb9338703d1ccf3",
    "cursos": [
     "tec-desenv-sistemas",
     "tec-admin",
